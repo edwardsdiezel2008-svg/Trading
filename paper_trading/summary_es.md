@@ -1,6 +1,6 @@
-# MES Paper Trading (1D) — updated 2026-11-29T20:17:44.519662+00:00
+# MES Paper Trading (1D) — updated 2026-11-29T23:18:07.221544+00:00
 
-Latest bar: 2026-11-27 00:00:00 · 2,608 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-11-29 00:00:00 · 2,609 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|

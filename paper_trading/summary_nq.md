@@ -1,6 +1,6 @@
-# MNQ Paper Trading (1D) — updated 2026-11-29T20:17:34.755421+00:00
+# MNQ Paper Trading (1D) — updated 2026-11-29T23:17:47.938962+00:00
 
-Latest bar: 2026-11-27 00:00:00 · 2,608 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-11-29 00:00:00 · 2,609 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
@@ -23,4 +23,4 @@ Latest bar: 2026-11-27 00:00:00 · 2,608 bars of history · $100,000 starting ca
 | Engulfing_Reversal(0.3) | FLAT | $96,039 | -4.0% | -0.31 | 39 |
 | CCI_Reversion(20,100) | FLAT | $95,948 | -4.1% | -0.24 | 100 |
 | VolProfile_Reversion(30) | FLAT | $95,533 | -4.5% | -0.21 | 140 |
-| Parabolic_SAR(af=0.02,max=0.2) | FLAT | $94,735 | -5.3% | -0.55 | 63 |
+| Parabolic_SAR(af=0.02,max=0.2) | FLAT | $94,735 | -5.3% | -0.54 | 63 |
