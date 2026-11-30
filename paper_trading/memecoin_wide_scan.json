@@ -1,5 +1,5 @@
 {
-  "updated_at_utc": "2026-11-30T20:19:51.055130+00:00",
+  "updated_at_utc": "2026-11-30T21:22:59.906439+00:00",
   "universe_size": 55,
   "min_volume_usd": 10000,
   "ranked": [
@@ -13,7 +13,7 @@
       "range_position": 1.0,
       "volume_24h_usd": 482.94,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:58.137000Z",
+      "as_of": "2026-11-30T21:20:01.250000Z",
       "rank": 1
     },
     {
@@ -26,7 +26,7 @@
       "range_position": 1.0,
       "volume_24h_usd": 535.37,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:48.137000Z",
+      "as_of": "2026-11-30T21:20:00.250000Z",
       "rank": 2
     },
     {
@@ -39,21 +39,34 @@
       "range_position": 1.0,
       "volume_24h_usd": 1011.35,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:57.594000Z",
+      "as_of": "2026-11-30T21:20:00.513000Z",
       "rank": 3
+    },
+    {
+      "symbol": "DEGENUSD",
+      "price": 0.00063816,
+      "change_24h_pct": 0.22,
+      "high_24h": 0.00063816,
+      "low_24h": 0.00063676,
+      "pct_from_24h_high": 0.0,
+      "range_position": 1.0,
+      "volume_24h_usd": 22.85,
+      "thin_liquidity": true,
+      "as_of": "2026-11-30T21:20:00.299000Z",
+      "rank": 4
     },
     {
       "symbol": "CATIUSD",
       "price": 0.037304,
-      "change_24h_pct": 1.15,
+      "change_24h_pct": 4.35,
       "high_24h": 0.037304,
       "low_24h": 0.035712,
       "pct_from_24h_high": 0.0,
       "range_position": 1.0,
-      "volume_24h_usd": 650.19,
+      "volume_24h_usd": 11.16,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:56.415000Z",
-      "rank": 4
+      "as_of": "2026-11-30T21:20:00.686000Z",
+      "rank": 5
     },
     {
       "symbol": "AIXBTUSD",
@@ -65,34 +78,99 @@
       "range_position": 1.0,
       "volume_24h_usd": 10.94,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:00.415000Z",
-      "rank": 5
-    },
-    {
-      "symbol": "BASEDUSD",
-      "price": 0.04169,
-      "change_24h_pct": 4.59,
-      "high_24h": 0.04169,
-      "low_24h": 0.03956,
-      "pct_from_24h_high": 0.0,
-      "range_position": 1.0,
-      "volume_24h_usd": 728.67,
-      "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:51.438000Z",
+      "as_of": "2026-11-30T21:20:00.686000Z",
       "rank": 6
     },
     {
-      "symbol": "MYROUSD",
-      "price": 0.0017306,
-      "change_24h_pct": 89.28,
-      "high_24h": 0.0018531,
-      "low_24h": 0.0008064,
-      "pct_from_24h_high": -6.611,
-      "range_position": 0.883,
-      "volume_24h_usd": 3420.7,
+      "symbol": "BASEDUSD",
+      "price": 0.04245,
+      "change_24h_pct": 6.55,
+      "high_24h": 0.04245,
+      "low_24h": 0.03956,
+      "pct_from_24h_high": 0.0,
+      "range_position": 1.0,
+      "volume_24h_usd": 668.79,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:17.966000Z",
+      "as_of": "2026-11-30T21:20:00.220000Z",
       "rank": 7
+    },
+    {
+      "symbol": "WENUSD",
+      "price": 4.0669e-06,
+      "change_24h_pct": 2.66,
+      "high_24h": 4.1026e-06,
+      "low_24h": 3.7698e-06,
+      "pct_from_24h_high": -0.87,
+      "range_position": 0.893,
+      "volume_24h_usd": 2577.67,
+      "thin_liquidity": true,
+      "as_of": "2026-11-30T21:20:00.299000Z",
+      "rank": 8
+    },
+    {
+      "symbol": "PNUTUSD",
+      "price": 0.02635,
+      "change_24h_pct": 1.07,
+      "high_24h": 0.02646,
+      "low_24h": 0.02545,
+      "pct_from_24h_high": -0.416,
+      "range_position": 0.891,
+      "volume_24h_usd": 2121.34,
+      "thin_liquidity": true,
+      "as_of": "2026-11-30T21:20:00.122000Z",
+      "rank": 9
+    },
+    {
+      "symbol": "USELESSUSD",
+      "price": 0.080422,
+      "change_24h_pct": 10.74,
+      "high_24h": 0.081816,
+      "low_24h": 0.07,
+      "pct_from_24h_high": -1.704,
+      "range_position": 0.882,
+      "volume_24h_usd": 16769.83,
+      "thin_liquidity": false,
+      "as_of": "2026-11-30T21:20:01.299000Z",
+      "rank": 10
+    },
+    {
+      "symbol": "PUMPUSD",
+      "price": 0.0026827,
+      "change_24h_pct": 1.4,
+      "high_24h": 0.0027028,
+      "low_24h": 0.002587,
+      "pct_from_24h_high": -0.744,
+      "range_position": 0.826,
+      "volume_24h_usd": 3921.04,
+      "thin_liquidity": true,
+      "as_of": "2026-11-30T21:20:01.381000Z",
+      "rank": 11
+    },
+    {
+      "symbol": "LUNCUSD",
+      "price": 4.647e-05,
+      "change_24h_pct": 1.73,
+      "high_24h": 4.699e-05,
+      "low_24h": 4.403e-05,
+      "pct_from_24h_high": -1.107,
+      "range_position": 0.824,
+      "volume_24h_usd": 33395.33,
+      "thin_liquidity": false,
+      "as_of": "2026-11-30T21:20:00.513000Z",
+      "rank": 12
+    },
+    {
+      "symbol": "PENGUUSD",
+      "price": 0.004363,
+      "change_24h_pct": 0.18,
+      "high_24h": 0.004384,
+      "low_24h": 0.004277,
+      "pct_from_24h_high": -0.479,
+      "range_position": 0.804,
+      "volume_24h_usd": 5176.51,
+      "thin_liquidity": true,
+      "as_of": "2026-11-30T21:20:01.122000Z",
+      "rank": 13
     },
     {
       "symbol": "SNEKUSD",
@@ -104,86 +182,190 @@
       "range_position": 0.761,
       "volume_24h_usd": 449.41,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:00.438000Z",
-      "rank": 8
+      "as_of": "2026-11-30T21:20:00.220000Z",
+      "rank": 14
     },
     {
-      "symbol": "USELESSUSD",
-      "price": 0.078672,
-      "change_24h_pct": 7.59,
-      "high_24h": 0.081816,
-      "low_24h": 0.07,
-      "pct_from_24h_high": -3.843,
-      "range_position": 0.734,
-      "volume_24h_usd": 17221.88,
+      "symbol": "WIFUSD",
+      "price": 0.1379,
+      "change_24h_pct": 0.8,
+      "high_24h": 0.1394,
+      "low_24h": 0.134,
+      "pct_from_24h_high": -1.076,
+      "range_position": 0.722,
+      "volume_24h_usd": 7621.29,
+      "thin_liquidity": true,
+      "as_of": "2026-11-30T21:20:01.513000Z",
+      "rank": 15
+    },
+    {
+      "symbol": "DOGEUSD",
+      "price": 0.057954,
+      "change_24h_pct": 0.95,
+      "high_24h": 0.058701,
+      "low_24h": 0.056133,
+      "pct_from_24h_high": -1.273,
+      "range_position": 0.709,
+      "volume_24h_usd": 2019446.06,
       "thin_liquidity": false,
-      "as_of": "2026-11-30T20:17:57.913000Z",
-      "rank": 9
+      "as_of": "2026-11-30T21:20:01.220000Z",
+      "rank": 16
     },
     {
       "symbol": "BONEUSD",
       "price": 0.038101,
-      "change_24h_pct": 3.17,
+      "change_24h_pct": 5.09,
       "high_24h": 0.038899,
       "low_24h": 0.036236,
       "pct_from_24h_high": -2.051,
       "range_position": 0.7,
-      "volume_24h_usd": 546.75,
+      "volume_24h_usd": 491.27,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:00.594000Z",
-      "rank": 10
+      "as_of": "2026-11-30T21:20:00.513000Z",
+      "rank": 17
     },
     {
       "symbol": "TRUMPUSD",
-      "price": 0.739,
-      "change_24h_pct": 2.92,
+      "price": 0.742,
+      "change_24h_pct": 4.65,
       "high_24h": 0.767,
       "low_24h": 0.686,
-      "pct_from_24h_high": -3.651,
-      "range_position": 0.654,
-      "volume_24h_usd": 79074.1,
+      "pct_from_24h_high": -3.259,
+      "range_position": 0.691,
+      "volume_24h_usd": 75563.38,
       "thin_liquidity": false,
-      "as_of": "2026-11-30T20:17:56.492000Z",
-      "rank": 11
+      "as_of": "2026-11-30T21:20:00.381000Z",
+      "rank": 18
     },
     {
-      "symbol": "LUNCUSD",
-      "price": 4.585e-05,
-      "change_24h_pct": 0.72,
-      "high_24h": 4.699e-05,
-      "low_24h": 4.403e-05,
-      "pct_from_24h_high": -2.426,
-      "range_position": 0.615,
-      "volume_24h_usd": 33480.99,
-      "thin_liquidity": false,
-      "as_of": "2026-11-30T20:17:57.594000Z",
-      "rank": 12
-    },
-    {
-      "symbol": "TROLLUSD",
-      "price": 0.0238,
-      "change_24h_pct": 0.04,
-      "high_24h": 0.02456,
-      "low_24h": 0.02272,
-      "pct_from_24h_high": -3.094,
-      "range_position": 0.587,
-      "volume_24h_usd": 4401.26,
+      "symbol": "MYROUSD",
+      "price": 0.0019981,
+      "change_24h_pct": 147.78,
+      "high_24h": 0.0025449,
+      "low_24h": 0.0008064,
+      "pct_from_24h_high": -21.486,
+      "range_position": 0.685,
+      "volume_24h_usd": 7759.59,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:23.913000Z",
-      "rank": 13
+      "as_of": "2026-11-30T21:20:00.122000Z",
+      "rank": 19
+    },
+    {
+      "symbol": "MANEKIUSD",
+      "price": 0.0001826,
+      "change_24h_pct": 0.05,
+      "high_24h": 0.0001849,
+      "low_24h": 0.0001779,
+      "pct_from_24h_high": -1.244,
+      "range_position": 0.671,
+      "volume_24h_usd": 513.62,
+      "thin_liquidity": true,
+      "as_of": "2026-11-30T21:20:00.513000Z",
+      "rank": 20
     },
     {
       "symbol": "BIRBUSD",
-      "price": 0.05422,
-      "change_24h_pct": 0.65,
+      "price": 0.05486,
+      "change_24h_pct": 2.68,
       "high_24h": 0.05604,
       "low_24h": 0.05255,
-      "pct_from_24h_high": -3.248,
-      "range_position": 0.479,
-      "volume_24h_usd": 8053.89,
+      "pct_from_24h_high": -2.106,
+      "range_position": 0.662,
+      "volume_24h_usd": 8092.81,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:48.415000Z",
-      "rank": 14
+      "as_of": "2026-11-30T21:20:00.686000Z",
+      "rank": 21
+    },
+    {
+      "symbol": "SHIBUSD",
+      "price": 3.63e-06,
+      "change_24h_pct": 0.97,
+      "high_24h": 3.694e-06,
+      "low_24h": 3.514e-06,
+      "pct_from_24h_high": -1.733,
+      "range_position": 0.644,
+      "volume_24h_usd": 244557.72,
+      "thin_liquidity": false,
+      "as_of": "2026-11-30T21:20:01.035000Z",
+      "rank": 22
+    },
+    {
+      "symbol": "HEHEUSD",
+      "price": 0.0007287,
+      "change_24h_pct": 0.01,
+      "high_24h": 0.0007451,
+      "low_24h": 0.0007021,
+      "pct_from_24h_high": -2.201,
+      "range_position": 0.619,
+      "volume_24h_usd": 1237.08,
+      "thin_liquidity": true,
+      "as_of": "2026-11-30T21:20:00.513000Z",
+      "rank": 23
+    },
+    {
+      "symbol": "TURBOUSD",
+      "price": 0.000573,
+      "change_24h_pct": 0.21,
+      "high_24h": 0.0005818,
+      "low_24h": 0.0005588,
+      "pct_from_24h_high": -1.513,
+      "range_position": 0.617,
+      "volume_24h_usd": 7055.13,
+      "thin_liquidity": true,
+      "as_of": "2026-11-30T21:20:01.299000Z",
+      "rank": 24
+    },
+    {
+      "symbol": "BONKUSD",
+      "price": 2.096e-06,
+      "change_24h_pct": 1.21,
+      "high_24h": 2.15e-06,
+      "low_24h": 2.024e-06,
+      "pct_from_24h_high": -2.512,
+      "range_position": 0.571,
+      "volume_24h_usd": 110698.52,
+      "thin_liquidity": false,
+      "as_of": "2026-11-30T21:20:00.686000Z",
+      "rank": 25
+    },
+    {
+      "symbol": "FARTCOINUSD",
+      "price": 0.07836,
+      "change_24h_pct": 0.8,
+      "high_24h": 0.08067,
+      "low_24h": 0.07544,
+      "pct_from_24h_high": -2.864,
+      "range_position": 0.558,
+      "volume_24h_usd": 43748.28,
+      "thin_liquidity": false,
+      "as_of": "2026-11-30T21:20:01.220000Z",
+      "rank": 26
+    },
+    {
+      "symbol": "CASHCATUSD",
+      "price": 0.05892,
+      "change_24h_pct": 19.22,
+      "high_24h": 0.06828,
+      "low_24h": 0.04732,
+      "pct_from_24h_high": -13.708,
+      "range_position": 0.553,
+      "volume_24h_usd": 215273.36,
+      "thin_liquidity": false,
+      "as_of": "2026-11-30T21:20:01.250000Z",
+      "rank": 27
+    },
+    {
+      "symbol": "PEPEUSD",
+      "price": 3.489e-06,
+      "change_24h_pct": 0.78,
+      "high_24h": 3.582e-06,
+      "low_24h": 3.384e-06,
+      "pct_from_24h_high": -2.596,
+      "range_position": 0.53,
+      "volume_24h_usd": 250933.79,
+      "thin_liquidity": false,
+      "as_of": "2026-11-30T21:20:01.122000Z",
+      "rank": 28
     },
     {
       "symbol": "TOSHIUSD",
@@ -195,49 +377,37 @@
       "range_position": 0.408,
       "volume_24h_usd": 8895.8,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:00.137000Z",
-      "rank": 15
-    },
-    {
-      "symbol": "CASHCATUSD",
-      "price": 0.0552,
-      "change_24h_pct": 11.29,
-      "high_24h": 0.06828,
-      "low_24h": 0.04732,
-      "pct_from_24h_high": -19.156,
-      "range_position": 0.376,
-      "volume_24h_usd": 209157.2,
-      "thin_liquidity": false,
-      "as_of": "2026-11-30T20:17:55.137000Z",
-      "rank": 16
+      "as_of": "2026-11-30T21:20:00.250000Z",
+      "rank": 29
     },
     {
       "symbol": "ELONUSD",
-      "price": 1.416e-08,
-      "change_24h_pct": 0.14,
+      "price": 1.43e-08,
+      "change_24h_pct": 1.92,
       "high_24h": 1.642e-08,
       "low_24h": 1.383e-08,
-      "pct_from_24h_high": -13.764,
-      "range_position": 0.127,
-      "volume_24h_usd": 35974.04,
+      "pct_from_24h_high": -12.911,
+      "range_position": 0.181,
+      "volume_24h_usd": 35257.13,
       "thin_liquidity": false,
-      "as_of": "2026-11-30T20:17:53.594000Z",
-      "rank": 17
+      "as_of": "2026-11-30T21:20:00.513000Z",
+      "rank": 30
+    },
+    {
+      "symbol": "TROLLUSD",
+      "price": 0.02292,
+      "change_24h_pct": 0.39,
+      "high_24h": 0.02456,
+      "low_24h": 0.02272,
+      "pct_from_24h_high": -6.678,
+      "range_position": 0.109,
+      "volume_24h_usd": 4724.36,
+      "thin_liquidity": true,
+      "as_of": "2026-11-30T21:20:00.299000Z",
+      "rank": 31
     }
   ],
   "not_moving": [
-    {
-      "symbol": "DEGENUSD",
-      "price": 0.00063676,
-      "change_24h_pct": 0.0,
-      "high_24h": 0.00063676,
-      "low_24h": 0.00063676,
-      "pct_from_24h_high": 0.0,
-      "range_position": 0.5,
-      "volume_24h_usd": 0.0,
-      "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:40.913000Z"
-    },
     {
       "symbol": "BANANAUSD",
       "price": 2.466,
@@ -248,7 +418,7 @@
       "range_position": 0.5,
       "volume_24h_usd": 0.0,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:57.966000Z"
+      "as_of": "2026-11-30T21:20:00.122000Z"
     },
     {
       "symbol": "PONKEUSD",
@@ -260,7 +430,7 @@
       "range_position": 0.5,
       "volume_24h_usd": 0.0,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:32.415000Z"
+      "as_of": "2026-11-30T21:20:00.686000Z"
     },
     {
       "symbol": "FWOGUSD",
@@ -272,31 +442,7 @@
       "range_position": 0.5,
       "volume_24h_usd": 0.0,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:38.913000Z"
-    },
-    {
-      "symbol": "MANEKIUSD",
-      "price": 0.0001816,
-      "change_24h_pct": -0.27,
-      "high_24h": 0.0001849,
-      "low_24h": 0.0001779,
-      "pct_from_24h_high": -1.785,
-      "range_position": 0.529,
-      "volume_24h_usd": 513.54,
-      "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:00.594000Z"
-    },
-    {
-      "symbol": "FARTCOINUSD",
-      "price": 0.07836,
-      "change_24h_pct": -0.36,
-      "high_24h": 0.08067,
-      "low_24h": 0.07544,
-      "pct_from_24h_high": -2.864,
-      "range_position": 0.558,
-      "volume_24h_usd": 43908.41,
-      "thin_liquidity": false,
-      "as_of": "2026-11-30T20:17:57.438000Z"
+      "as_of": "2026-11-30T21:20:00.299000Z"
     },
     {
       "symbol": "ORDIUSD",
@@ -308,55 +454,43 @@
       "range_position": 0.487,
       "volume_24h_usd": 1845.71,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:57.438000Z"
+      "as_of": "2026-11-30T21:20:01.220000Z"
     },
     {
-      "symbol": "DOGEUSD",
-      "price": 0.05766,
-      "change_24h_pct": -0.52,
-      "high_24h": 0.058701,
-      "low_24h": 0.056133,
-      "pct_from_24h_high": -1.773,
-      "range_position": 0.595,
-      "volume_24h_usd": 2056079.31,
-      "thin_liquidity": false,
-      "as_of": "2026-11-30T20:17:57.438000Z"
-    },
-    {
-      "symbol": "SHIBUSD",
-      "price": 3.609e-06,
-      "change_24h_pct": -0.61,
-      "high_24h": 3.694e-06,
-      "low_24h": 3.514e-06,
-      "pct_from_24h_high": -2.301,
-      "range_position": 0.528,
-      "volume_24h_usd": 250134.44,
-      "thin_liquidity": false,
-      "as_of": "2026-11-30T20:17:57.956000Z"
-    },
-    {
-      "symbol": "WENUSD",
-      "price": 3.9227e-06,
-      "change_24h_pct": -0.81,
-      "high_24h": 4.131e-06,
-      "low_24h": 3.7698e-06,
-      "pct_from_24h_high": -5.042,
-      "range_position": 0.423,
-      "volume_24h_usd": 2081.17,
+      "symbol": "CAWUSD",
+      "price": 4.08e-09,
+      "change_24h_pct": -0.73,
+      "high_24h": 4.32e-09,
+      "low_24h": 3.99e-09,
+      "pct_from_24h_high": -5.556,
+      "range_position": 0.273,
+      "volume_24h_usd": 5210.64,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:41.913000Z"
+      "as_of": "2026-11-30T21:20:00.220000Z"
     },
     {
-      "symbol": "BONKUSD",
-      "price": 2.073e-06,
-      "change_24h_pct": -0.96,
-      "high_24h": 2.15e-06,
-      "low_24h": 2.024e-06,
-      "pct_from_24h_high": -3.581,
-      "range_position": 0.389,
-      "volume_24h_usd": 107928.14,
+      "symbol": "VINEUSD",
+      "price": 0.0087357,
+      "change_24h_pct": -0.75,
+      "high_24h": 0.0092399,
+      "low_24h": 0.0083393,
+      "pct_from_24h_high": -5.457,
+      "range_position": 0.44,
+      "volume_24h_usd": 7200.01,
+      "thin_liquidity": true,
+      "as_of": "2026-11-30T21:20:01.299000Z"
+    },
+    {
+      "symbol": "FLOKIUSD",
+      "price": 1.602e-05,
+      "change_24h_pct": -0.87,
+      "high_24h": 1.634e-05,
+      "low_24h": 1.581e-05,
+      "pct_from_24h_high": -1.958,
+      "range_position": 0.396,
+      "volume_24h_usd": 10971.72,
       "thin_liquidity": false,
-      "as_of": "2026-11-30T20:17:55.415000Z"
+      "as_of": "2026-11-30T21:20:01.122000Z"
     },
     {
       "symbol": "LADYSUSD",
@@ -368,31 +502,19 @@
       "range_position": 0.0,
       "volume_24h_usd": 37.89,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:15.137000Z"
+      "as_of": "2026-11-30T21:20:00.250000Z"
     },
     {
-      "symbol": "TURBOUSD",
-      "price": 0.0005654,
-      "change_24h_pct": -1.12,
-      "high_24h": 0.0005818,
-      "low_24h": 0.0005588,
-      "pct_from_24h_high": -2.819,
-      "range_position": 0.287,
-      "volume_24h_usd": 6504.52,
+      "symbol": "MOODENGUSD",
+      "price": 0.028371,
+      "change_24h_pct": -1.38,
+      "high_24h": 0.028768,
+      "low_24h": 0.027703,
+      "pct_from_24h_high": -1.38,
+      "range_position": 0.627,
+      "volume_24h_usd": 532.11,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:57.913000Z"
-    },
-    {
-      "symbol": "PNUTUSD",
-      "price": 0.02633,
-      "change_24h_pct": -1.16,
-      "high_24h": 0.02664,
-      "low_24h": 0.02545,
-      "pct_from_24h_high": -1.164,
-      "range_position": 0.739,
-      "volume_24h_usd": 2316.85,
-      "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:00.966000Z"
+      "as_of": "2026-11-30T21:20:01.513000Z"
     },
     {
       "symbol": "GEKKOUSD",
@@ -404,7 +526,7 @@
       "range_position": 0.03,
       "volume_24h_usd": 130.46,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:48.594000Z"
+      "as_of": "2026-11-30T21:20:00.513000Z"
     },
     {
       "symbol": "CLANKERUSD",
@@ -416,7 +538,7 @@
       "range_position": 0.648,
       "volume_24h_usd": 151.24,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:36.137000Z"
+      "as_of": "2026-11-30T21:20:01.250000Z"
     },
     {
       "symbol": "BINKUSD",
@@ -428,43 +550,19 @@
       "range_position": 0.0,
       "volume_24h_usd": 3.01,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:57.492000Z"
+      "as_of": "2026-11-30T21:20:01.381000Z"
     },
     {
-      "symbol": "GOATUSD",
-      "price": 0.01162,
-      "change_24h_pct": -1.61,
-      "high_24h": 0.01205,
-      "low_24h": 0.0116,
-      "pct_from_24h_high": -3.568,
-      "range_position": 0.044,
-      "volume_24h_usd": 735.37,
+      "symbol": "SPXUSD",
+      "price": 0.27034,
+      "change_24h_pct": -1.66,
+      "high_24h": 0.27491,
+      "low_24h": 0.267,
+      "pct_from_24h_high": -1.662,
+      "range_position": 0.422,
+      "volume_24h_usd": 232.66,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:57.956000Z"
-    },
-    {
-      "symbol": "PEPEUSD",
-      "price": 3.452e-06,
-      "change_24h_pct": -1.68,
-      "high_24h": 3.582e-06,
-      "low_24h": 3.384e-06,
-      "pct_from_24h_high": -3.629,
-      "range_position": 0.343,
-      "volume_24h_usd": 253151.52,
-      "thin_liquidity": false,
-      "as_of": "2026-11-30T20:17:57.966000Z"
-    },
-    {
-      "symbol": "HEHEUSD",
-      "price": 0.0007021,
-      "change_24h_pct": -1.69,
-      "high_24h": 0.0007451,
-      "low_24h": 0.0007021,
-      "pct_from_24h_high": -5.771,
-      "range_position": 0.0,
-      "volume_24h_usd": 1173.72,
-      "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:33.594000Z"
+      "as_of": "2026-11-30T21:20:00.122000Z"
     },
     {
       "symbol": "MELANIAUSD",
@@ -476,79 +574,31 @@
       "range_position": 0.445,
       "volume_24h_usd": 442.11,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:55.956000Z"
+      "as_of": "2026-11-30T21:20:00.035000Z"
+    },
+    {
+      "symbol": "CHILLGUYUSD",
+      "price": 0.00722,
+      "change_24h_pct": -1.9,
+      "high_24h": 0.00742,
+      "low_24h": 0.00712,
+      "pct_from_24h_high": -2.695,
+      "range_position": 0.333,
+      "volume_24h_usd": 2214.62,
+      "thin_liquidity": true,
+      "as_of": "2026-11-30T21:20:00.686000Z"
     },
     {
       "symbol": "CORGIAIUSD",
-      "price": 1.9696e-05,
-      "change_24h_pct": -1.86,
+      "price": 1.9612e-05,
+      "change_24h_pct": -2.28,
       "high_24h": 2.0234e-05,
-      "low_24h": 1.9696e-05,
-      "pct_from_24h_high": -2.659,
+      "low_24h": 1.9612e-05,
+      "pct_from_24h_high": -3.074,
       "range_position": 0.0,
-      "volume_24h_usd": 750.81,
+      "volume_24h_usd": 1130.04,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:00.137000Z"
-    },
-    {
-      "symbol": "MOODENGUSD",
-      "price": 0.028227,
-      "change_24h_pct": -1.88,
-      "high_24h": 0.028768,
-      "low_24h": 0.027703,
-      "pct_from_24h_high": -1.881,
-      "range_position": 0.492,
-      "volume_24h_usd": 530.92,
-      "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:57.594000Z"
-    },
-    {
-      "symbol": "WIFUSD",
-      "price": 0.1358,
-      "change_24h_pct": -2.3,
-      "high_24h": 0.1394,
-      "low_24h": 0.134,
-      "pct_from_24h_high": -2.582,
-      "range_position": 0.333,
-      "volume_24h_usd": 6755.83,
-      "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:57.594000Z"
-    },
-    {
-      "symbol": "COQUSD",
-      "price": 7.191e-08,
-      "change_24h_pct": -2.3,
-      "high_24h": 7.401e-08,
-      "low_24h": 7.118e-08,
-      "pct_from_24h_high": -2.837,
-      "range_position": 0.258,
-      "volume_24h_usd": 378.05,
-      "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:57.438000Z"
-    },
-    {
-      "symbol": "FLOKIUSD",
-      "price": 1.586e-05,
-      "change_24h_pct": -2.4,
-      "high_24h": 1.634e-05,
-      "low_24h": 1.581e-05,
-      "pct_from_24h_high": -2.938,
-      "range_position": 0.094,
-      "volume_24h_usd": 10676.0,
-      "thin_liquidity": false,
-      "as_of": "2026-11-30T20:17:57.966000Z"
-    },
-    {
-      "symbol": "PENGUUSD",
-      "price": 0.004334,
-      "change_24h_pct": -2.43,
-      "high_24h": 0.004442,
-      "low_24h": 0.004277,
-      "pct_from_24h_high": -2.431,
-      "range_position": 0.345,
-      "volume_24h_usd": 5378.91,
-      "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:57.966000Z"
+      "as_of": "2026-11-30T21:20:00.250000Z"
     },
     {
       "symbol": "HMSTRUSD",
@@ -560,19 +610,19 @@
       "range_position": 0.003,
       "volume_24h_usd": 117.67,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:00.966000Z"
+      "as_of": "2026-11-30T21:20:00.122000Z"
     },
     {
-      "symbol": "PUMPUSD",
-      "price": 0.0026163,
-      "change_24h_pct": -2.75,
-      "high_24h": 0.0027028,
-      "low_24h": 0.002587,
-      "pct_from_24h_high": -3.2,
-      "range_position": 0.253,
-      "volume_24h_usd": 4546.89,
+      "symbol": "COQUSD",
+      "price": 7.191e-08,
+      "change_24h_pct": -2.81,
+      "high_24h": 7.399e-08,
+      "low_24h": 7.118e-08,
+      "pct_from_24h_high": -2.811,
+      "range_position": 0.26,
+      "volume_24h_usd": 366.21,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:57.492000Z"
+      "as_of": "2026-11-30T21:20:01.220000Z"
     },
     {
       "symbol": "NOTUSD",
@@ -584,31 +634,19 @@
       "range_position": 0.0,
       "volume_24h_usd": 30.58,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:57.594000Z"
+      "as_of": "2026-11-30T21:20:00.513000Z"
     },
     {
-      "symbol": "SPXUSD",
-      "price": 0.26753,
-      "change_24h_pct": -3.01,
-      "high_24h": 0.27582,
-      "low_24h": 0.267,
-      "pct_from_24h_high": -3.006,
-      "range_position": 0.06,
-      "volume_24h_usd": 232.68,
+      "symbol": "GOATUSD",
+      "price": 0.01164,
+      "change_24h_pct": -3.08,
+      "high_24h": 0.01205,
+      "low_24h": 0.0116,
+      "pct_from_24h_high": -3.402,
+      "range_position": 0.089,
+      "volume_24h_usd": 731.73,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:38.966000Z"
-    },
-    {
-      "symbol": "CAWUSD",
-      "price": 4.05e-09,
-      "change_24h_pct": -3.11,
-      "high_24h": 4.32e-09,
-      "low_24h": 4e-09,
-      "pct_from_24h_high": -6.25,
-      "range_position": 0.156,
-      "volume_24h_usd": 4918.04,
-      "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:00.438000Z"
+      "as_of": "2026-11-30T21:20:01.035000Z"
     },
     {
       "symbol": "GOATEDUSD",
@@ -620,31 +658,7 @@
       "range_position": 0.0,
       "volume_24h_usd": 22.86,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:54.594000Z"
-    },
-    {
-      "symbol": "CHILLGUYUSD",
-      "price": 0.00715,
-      "change_24h_pct": -3.64,
-      "high_24h": 0.00742,
-      "low_24h": 0.00715,
-      "pct_from_24h_high": -3.639,
-      "range_position": 0.0,
-      "volume_24h_usd": 2274.42,
-      "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:57.415000Z"
-    },
-    {
-      "symbol": "VINEUSD",
-      "price": 0.0085248,
-      "change_24h_pct": -4.44,
-      "high_24h": 0.0092399,
-      "low_24h": 0.0083393,
-      "pct_from_24h_high": -7.739,
-      "range_position": 0.206,
-      "volume_24h_usd": 7113.45,
-      "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:57.913000Z"
+      "as_of": "2026-11-30T21:20:00.513000Z"
     },
     {
       "symbol": "DOGSUSD",
@@ -656,7 +670,7 @@
       "range_position": 0.109,
       "volume_24h_usd": 1199.85,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:23.966000Z"
+      "as_of": "2026-11-30T21:20:00.122000Z"
     },
     {
       "symbol": "LOAFUSD",
@@ -668,7 +682,7 @@
       "range_position": 0.0,
       "volume_24h_usd": 400.83,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:00.438000Z"
+      "as_of": "2026-11-30T21:20:00.220000Z"
     },
     {
       "symbol": "ACTUSD",
@@ -680,7 +694,7 @@
       "range_position": 0.027,
       "volume_24h_usd": 9009.81,
       "thin_liquidity": true,
-      "as_of": "2026-11-30T20:17:57.956000Z"
+      "as_of": "2026-11-30T21:20:00.035000Z"
     }
   ]
 }
