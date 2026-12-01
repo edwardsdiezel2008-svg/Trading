@@ -1,10 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-11-16T04:20:59.208357+00:00",
-      "flagged": {}
-    },
-    {
       "timestamp": "2026-11-16T06:19:48.377119+00:00",
       "flagged": {}
     },
@@ -891,6 +887,13 @@
     },
     {
       "timestamp": "2026-12-01T00:22:08.069551+00:00",
+      "flagged": {
+        "MYROUSD": "elevated",
+        "ACTUSD": "elevated"
+      }
+    },
+    {
+      "timestamp": "2026-12-01T03:20:11.565457+00:00",
       "flagged": {
         "MYROUSD": "elevated",
         "ACTUSD": "elevated"
