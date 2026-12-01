@@ -1,12 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-11-16T02:01:48.360462+00:00",
-      "flagged": {
-        "VINEUSD": "elevated"
-      }
-    },
-    {
       "timestamp": "2026-11-16T04:20:59.208357+00:00",
       "flagged": {}
     },
@@ -892,6 +886,13 @@
     {
       "timestamp": "2026-11-30T21:22:59.906439+00:00",
       "flagged": {
+        "ACTUSD": "elevated"
+      }
+    },
+    {
+      "timestamp": "2026-12-01T00:22:08.069551+00:00",
+      "flagged": {
+        "MYROUSD": "elevated",
         "ACTUSD": "elevated"
       }
     }
