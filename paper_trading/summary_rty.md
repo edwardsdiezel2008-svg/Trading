@@ -1,10 +1,10 @@
-# M2K Paper Trading (1D) — updated 2026-12-02T08:20:22.242381+00:00
+# M2K Paper Trading (1D) — updated 2026-12-02T08:56:36.184854+00:00
 
 Latest bar: 2026-12-02 00:00:00 · 2,385 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $196,507 | +96.5% | — | 1 |
+| *Buy & Hold (benchmark)* | — | $196,500 | +96.5% | — | 1 |
 | VWAP_Reversion(20,2%) | FLAT | $107,440 | +7.4% | 0.42 | 147 |
 | Parabolic_SAR(af=0.02,max=0.2) | LONG | $106,960 | +7.0% | 0.36 | 233 |
 | Bollinger_Reversion(20,2sd) | FLAT | $105,814 | +5.8% | 0.38 | 87 |
