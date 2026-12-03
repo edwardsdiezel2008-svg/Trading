@@ -1,14 +1,14 @@
-# M2K Paper Trading (1D) — updated 2026-12-03T11:33:30.297366+00:00
+# M2K Paper Trading (1D) — updated 2026-12-03T15:18:42.025523+00:00
 
 Latest bar: 2026-12-03 00:00:00 · 2,386 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $197,026 | +97.0% | — | 1 |
-| VWAP_Reversion(20,2%) | SHORT | $107,475 | +7.5% | 0.42 | 148 |
-| Parabolic_SAR(af=0.02,max=0.2) | LONG | $106,997 | +7.0% | 0.36 | 233 |
+| *Buy & Hold (benchmark)* | — | $196,358 | +96.4% | — | 1 |
+| VWAP_Reversion(20,2%) | SHORT | $107,522 | +7.5% | 0.43 | 148 |
+| Parabolic_SAR(af=0.02,max=0.2) | LONG | $106,950 | +6.9% | 0.36 | 233 |
 | Bollinger_Reversion(20,2sd) | FLAT | $105,814 | +5.8% | 0.38 | 87 |
-| Keltner_Breakout(20,m=2.0) | SHORT | $103,315 | +3.3% | 0.17 | 33 |
+| Keltner_Breakout(20,m=2.0) | SHORT | $103,362 | +3.4% | 0.17 | 33 |
 | ZScore_Reversion(20,z=2.0) | FLAT | $103,148 | +3.1% | 0.23 | 93 |
 | Stochastic_Reversion(14,20/80) | FLAT | $102,230 | +2.2% | 0.17 | 88 |
 | Donchian_Breakout(20) | FLAT | $101,661 | +1.7% | 0.12 | 32 |
