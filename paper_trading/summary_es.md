@@ -1,12 +1,12 @@
-# MES Paper Trading (1D) — updated 2026-12-03T03:18:31.125323+00:00
+# MES Paper Trading (1D) — updated 2026-12-03T07:18:36.113469+00:00
 
-Latest bar: 2026-12-02 00:00:00 · 2,612 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-03 00:00:00 · 2,613 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $341,388 | +241.4% | — | 1 |
+| *Buy & Hold (benchmark)* | — | $340,709 | +240.7% | — | 1 |
 | RSI_Reversion(14,30/70) | FLAT | $106,989 | +7.0% | 0.52 | 85 |
-| MA_Crossover(10/50) | SHORT | $105,542 | +5.5% | 0.16 | 63 |
+| MA_Crossover(10/50) | SHORT | $105,615 | +5.6% | 0.17 | 63 |
 | Parabolic_SAR(af=0.02,max=0.2) | FLAT | $103,928 | +3.9% | 0.20 | 140 |
 | VolProfile_Reversion(30) | FLAT | $102,767 | +2.8% | 0.12 | 286 |
 | Donchian_Breakout(20) | FLAT | $101,290 | +1.3% | 0.07 | 29 |
@@ -21,6 +21,6 @@ Latest bar: 2026-12-02 00:00:00 · 2,612 bars of history · $100,000 starting ca
 | Engulfing_Reversal(0.3) | FLAT | $95,250 | -4.7% | -0.39 | 51 |
 | ZScore_Reversion(20,z=2.0) | FLAT | $95,210 | -4.8% | -0.38 | 30 |
 | CCI_Reversion(20,100) | FLAT | $95,141 | -4.9% | -0.39 | 90 |
-| Bollinger_Reversion(20,2sd) | FLAT | $94,977 | -5.0% | -0.39 | 27 |
+| Bollinger_Reversion(20,2sd) | FLAT | $94,977 | -5.0% | -0.38 | 27 |
 | TPO_Reversion(60,p=5) | FLAT | $94,554 | -5.4% | -0.45 | 66 |
 | Stochastic_Reversion(14,20/80) | FLAT | $94,300 | -5.7% | -0.48 | 29 |

@@ -1,15 +1,15 @@
-# MGC Paper Trading (5min) — updated 2026-12-03T03:19:04.264113+00:00
+# MGC Paper Trading (5min) — updated 2026-12-03T07:19:01.935744+00:00
 
-Latest bar: 2026-12-03 03:05:00 · 35,523 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-03 07:05:00 · 35,549 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $80,929 | -19.1% | — | 1 |
-| ORB_ATR_Target(6,1.5xATR) | LONG | $107,091 | +7.1% | 1.27 | 759 |
-| Supertrend(10,m=3.0) | LONG | $106,765 | +6.8% | 0.73 | 904 |
+| *Buy & Hold (benchmark)* | — | $81,054 | -18.9% | — | 1 |
+| ORB_ATR_Target(6,1.5xATR) | FLAT | $107,066 | +7.1% | 1.27 | 761 |
+| Supertrend(10,m=3.0) | LONG | $106,391 | +6.4% | 0.69 | 906 |
 | MA_Crossover(10/50) | FLAT | $105,078 | +5.1% | 0.63 | 725 |
-| ATR_Vol_Breakout(14,k=1.5) | SHORT | $104,731 | +4.7% | 0.52 | 585 |
-| RSI_Reversion(14,30/70) | FLAT | $102,746 | +2.7% | 0.72 | 1006 |
+| ATR_Vol_Breakout(14,k=1.5) | SHORT | $104,674 | +4.7% | 0.52 | 585 |
+| RSI_Reversion(14,30/70) | FLAT | $102,780 | +2.8% | 0.73 | 1007 |
 | Opening_Range_Breakout(6) | FLAT | $102,488 | +2.5% | 0.50 | 83 |
 | MACD_Momentum(12/26/9) | FLAT | $102,202 | +2.2% | 0.29 | 2216 |
 | Keltner_Breakout(20,m=2.0) | FLAT | $102,142 | +2.1% | 0.28 | 414 |
@@ -19,7 +19,7 @@ Latest bar: 2026-12-03 03:05:00 · 35,523 bars of history · $100,000 starting c
 | Parabolic_SAR(af=0.02,max=0.2) | FLAT | $98,042 | -2.0% | -0.31 | 1129 |
 | TPO_Reversion(60,p=5) | FLAT | $96,434 | -3.6% | -0.81 | 963 |
 | ZScore_Reversion(20,z=2.0) | FLAT | $96,365 | -3.6% | -0.80 | 604 |
-| VolProfile_Reversion(30) | FLAT | $96,343 | -3.7% | -0.73 | 2594 |
+| VolProfile_Reversion(30) | FLAT | $96,352 | -3.6% | -0.72 | 2590 |
 | Engulfing_Reversal(0.3) | FLAT | $96,128 | -3.9% | -1.05 | 242 |
 | Stochastic_Reversion(14,20/80) | FLAT | $95,694 | -4.3% | -0.83 | 750 |
 | Bollinger_Reversion(20,2sd) | FLAT | $95,673 | -4.3% | -0.95 | 452 |
