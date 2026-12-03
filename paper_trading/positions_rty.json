@@ -2,7 +2,7 @@
   "symbol": "M2K",
   "freq": "1D",
   "leverage": 1.0,
-  "updated_at_utc": "2026-12-03T15:18:42.010591+00:00",
+  "updated_at_utc": "2026-12-03T18:19:22.474497+00:00",
   "latest_bar": "2026-12-03 00:00:00",
   "bar_count": 2386,
   "buy_and_hold_equity_curve": [
@@ -1004,7 +1004,7 @@
     ],
     [
       "2026-12-03 00:00:00",
-      196358.36
+      197607.73
     ]
   ],
   "strategies": {
@@ -4041,7 +4041,7 @@
     "Parabolic_SAR(af=0.02,max=0.2)": {
       "position": 1,
       "position_label": "LONG",
-      "equity": 106949.89,
+      "equity": 107037.89,
       "max_drawdown": -0.0444,
       "open_trade": {
         "direction": 1,
@@ -5049,7 +5049,7 @@
         ],
         [
           "2026-12-03 00:00:00",
-          106949.89
+          107037.89
         ]
       ]
     },
@@ -12126,7 +12126,7 @@
     "Keltner_Breakout(20,m=2.0)": {
       "position": -1,
       "position_label": "SHORT",
-      "equity": 103362.4,
+      "equity": 103274.4,
       "max_drawdown": -0.0428,
       "open_trade": {
         "direction": -1,
@@ -13134,18 +13134,18 @@
         ],
         [
           "2026-12-03 00:00:00",
-          103362.4
+          103274.4
         ]
       ]
     },
     "VWAP_Reversion(20,2%)": {
       "position": -1,
       "position_label": "SHORT",
-      "equity": 107522.4,
+      "equity": 107379.9,
       "max_drawdown": -0.0337,
       "open_trade": {
         "direction": -1,
-        "entry_price": 2783.0,
+        "entry_price": 2772.10009765625,
         "entry_time": "2026-12-03 00:00:00",
         "units": 1.0
       },
@@ -14149,7 +14149,7 @@
         ],
         [
           "2026-12-03 00:00:00",
-          107522.4
+          107379.9
         ]
       ]
     },
