@@ -2,7 +2,7 @@
   "symbol": "M2K",
   "freq": "5min",
   "leverage": 1.0,
-  "updated_at_utc": "2026-12-05T07:37:14.170356+00:00",
+  "updated_at_utc": "2026-12-05T11:19:38.158068+00:00",
   "latest_bar": "2026-12-04 21:55:00",
   "bar_count": 35905,
   "buy_and_hold_equity_curve": [
@@ -1004,14 +1004,14 @@
     ],
     [
       "2026-12-04 21:55:00",
-      94932.25
+      94904.88
     ]
   ],
   "strategies": {
     "MA_Crossover(10/50)": {
       "position": -1,
       "position_label": "SHORT",
-      "equity": 98629.92,
+      "equity": 98633.92,
       "max_drawdown": -0.0442,
       "open_trade": {
         "direction": -1,
@@ -2019,14 +2019,14 @@
         ],
         [
           "2026-12-04 21:55:00",
-          98629.92
+          98633.92
         ]
       ]
     },
     "Donchian_Breakout(20)": {
       "position": -1,
       "position_label": "SHORT",
-      "equity": 96370.47,
+      "equity": 96374.47,
       "max_drawdown": -0.0471,
       "open_trade": {
         "direction": -1,
@@ -3034,7 +3034,7 @@
         ],
         [
           "2026-12-04 21:55:00",
-          96370.47
+          96374.47
         ]
       ]
     },
@@ -10111,7 +10111,7 @@
     "ATR_Vol_Breakout(14,k=1.5)": {
       "position": -1,
       "position_label": "SHORT",
-      "equity": 97107.4,
+      "equity": 97111.4,
       "max_drawdown": -0.0413,
       "open_trade": {
         "direction": -1,
@@ -11119,7 +11119,7 @@
         ],
         [
           "2026-12-04 21:55:00",
-          97107.4
+          97111.4
         ]
       ]
     },
@@ -15166,7 +15166,7 @@
     "Inside_Bar_Breakout(0.6)": {
       "position": 1,
       "position_label": "LONG",
-      "equity": 101540.08,
+      "equity": 101536.08,
       "max_drawdown": -0.0169,
       "open_trade": {
         "direction": 1,
@@ -16174,14 +16174,14 @@
         ],
         [
           "2026-12-04 21:55:00",
-          101540.08
+          101536.08
         ]
       ]
     },
     "Opening_Range_Breakout(6)": {
       "position": -1,
       "position_label": "SHORT",
-      "equity": 98119.1,
+      "equity": 98123.1,
       "max_drawdown": -0.044,
       "open_trade": {
         "direction": -1,
@@ -17189,14 +17189,14 @@
         ],
         [
           "2026-12-04 21:55:00",
-          98119.1
+          98123.1
         ]
       ]
     },
     "ORB_ATR_Target(6,1.5xATR)": {
       "position": -1,
       "position_label": "SHORT",
-      "equity": 99062.41,
+      "equity": 99066.41,
       "max_drawdown": -0.0201,
       "open_trade": {
         "direction": -1,
@@ -18204,7 +18204,7 @@
         ],
         [
           "2026-12-04 21:55:00",
-          99062.41
+          99066.41
         ]
       ]
     },

@@ -2,7 +2,7 @@
   "symbol": "MCL",
   "freq": "5min",
   "leverage": 1.0,
-  "updated_at_utc": "2026-12-05T07:37:27.939461+00:00",
+  "updated_at_utc": "2026-12-05T11:19:53.743122+00:00",
   "latest_bar": "2026-12-04 21:55:00",
   "bar_count": 36025,
   "buy_and_hold_equity_curve": [
@@ -1004,14 +1004,14 @@
     ],
     [
       "2026-12-04 21:55:00",
-      92701.71
+      92790.98
     ]
   ],
   "strategies": {
     "MA_Crossover(10/50)": {
       "position": 1,
       "position_label": "LONG",
-      "equity": 101013.27,
+      "equity": 101021.27,
       "max_drawdown": -0.0237,
       "open_trade": {
         "direction": 1,
@@ -2019,14 +2019,14 @@
         ],
         [
           "2026-12-04 21:55:00",
-          101013.27
+          101021.27
         ]
       ]
     },
     "Donchian_Breakout(20)": {
       "position": 1,
       "position_label": "LONG",
-      "equity": 103227.22,
+      "equity": 103235.22,
       "max_drawdown": -0.0184,
       "open_trade": {
         "direction": 1,
@@ -3034,7 +3034,7 @@
         ],
         [
           "2026-12-04 21:55:00",
-          103227.22
+          103235.22
         ]
       ]
     },
@@ -10111,7 +10111,7 @@
     "ATR_Vol_Breakout(14,k=1.5)": {
       "position": 1,
       "position_label": "LONG",
-      "equity": 99798.9,
+      "equity": 99806.9,
       "max_drawdown": -0.036,
       "open_trade": {
         "direction": 1,
@@ -11119,14 +11119,14 @@
         ],
         [
           "2026-12-04 21:55:00",
-          99798.9
+          99806.9
         ]
       ]
     },
     "Supertrend(10,m=3.0)": {
       "position": 1,
       "position_label": "LONG",
-      "equity": 100861.09,
+      "equity": 100869.09,
       "max_drawdown": -0.0276,
       "open_trade": {
         "direction": 1,
@@ -12134,14 +12134,14 @@
         ],
         [
           "2026-12-04 21:55:00",
-          100861.09
+          100869.09
         ]
       ]
     },
     "Keltner_Breakout(20,m=2.0)": {
       "position": 1,
       "position_label": "LONG",
-      "equity": 100566.41,
+      "equity": 100574.41,
       "max_drawdown": -0.036,
       "open_trade": {
         "direction": 1,
@@ -13149,7 +13149,7 @@
         ],
         [
           "2026-12-04 21:55:00",
-          100566.41
+          100574.41
         ]
       ]
     },
@@ -16186,7 +16186,7 @@
     "Opening_Range_Breakout(6)": {
       "position": 1,
       "position_label": "LONG",
-      "equity": 97494.44,
+      "equity": 97502.44,
       "max_drawdown": -0.0351,
       "open_trade": {
         "direction": 1,
@@ -17194,14 +17194,14 @@
         ],
         [
           "2026-12-04 21:55:00",
-          97494.44
+          97502.44
         ]
       ]
     },
     "ORB_ATR_Target(6,1.5xATR)": {
       "position": 1,
       "position_label": "LONG",
-      "equity": 100137.0,
+      "equity": 100145.0,
       "max_drawdown": -0.0242,
       "open_trade": {
         "direction": 1,
@@ -18209,7 +18209,7 @@
         ],
         [
           "2026-12-04 21:55:00",
-          100137.0
+          100145.0
         ]
       ]
     },

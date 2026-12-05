@@ -1,21 +1,21 @@
-# MCL Paper Trading (5min) — updated 2026-12-05T07:37:28.044352+00:00
+# MCL Paper Trading (5min) — updated 2026-12-05T11:19:53.876950+00:00
 
 Latest bar: 2026-12-04 21:55:00 · 36,025 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $92,702 | -7.3% | — | 1 |
-| Donchian_Breakout(20) | LONG | $103,227 | +3.2% | 0.78 | 813 |
-| MA_Crossover(10/50) | LONG | $101,013 | +1.0% | 0.25 | 936 |
-| Supertrend(10,m=3.0) | LONG | $100,861 | +0.9% | 0.22 | 921 |
-| Keltner_Breakout(20,m=2.0) | LONG | $100,566 | +0.6% | 0.15 | 530 |
+| *Buy & Hold (benchmark)* | — | $92,791 | -7.2% | — | 1 |
+| Donchian_Breakout(20) | LONG | $103,235 | +3.2% | 0.78 | 813 |
+| MA_Crossover(10/50) | LONG | $101,021 | +1.0% | 0.25 | 936 |
+| Supertrend(10,m=3.0) | LONG | $100,869 | +0.9% | 0.22 | 921 |
+| Keltner_Breakout(20,m=2.0) | LONG | $100,574 | +0.6% | 0.15 | 530 |
 | VWAP_Reversion(20,2%) | FLAT | $100,185 | +0.2% | 0.31 | 22 |
-| ORB_ATR_Target(6,1.5xATR) | LONG | $100,137 | +0.1% | 0.06 | 775 |
+| ORB_ATR_Target(6,1.5xATR) | LONG | $100,145 | +0.1% | 0.06 | 775 |
 | RSI_Reversion(14,30/70) | FLAT | $99,856 | -0.1% | -0.07 | 1063 |
-| ATR_Vol_Breakout(14,k=1.5) | LONG | $99,799 | -0.2% | -0.04 | 706 |
+| ATR_Vol_Breakout(14,k=1.5) | LONG | $99,807 | -0.2% | -0.03 | 706 |
 | ZScore_Reversion(20,z=2.0) | FLAT | $99,784 | -0.2% | -0.06 | 1426 |
 | Bollinger_Reversion(20,2sd) | FLAT | $98,845 | -1.2% | -0.35 | 1263 |
-| Opening_Range_Breakout(6) | LONG | $97,494 | -2.5% | -0.60 | 353 |
+| Opening_Range_Breakout(6) | LONG | $97,502 | -2.5% | -0.60 | 353 |
 | Stochastic_Reversion(14,20/80) | FLAT | $96,918 | -3.1% | -1.07 | 1269 |
 | VolProfile_Reversion(30) | FLAT | $95,815 | -4.2% | -1.56 | 3880 |
 | CCI_Reversion(20,100) | FLAT | $95,616 | -4.4% | -1.64 | 2708 |
