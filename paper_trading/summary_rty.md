@@ -1,6 +1,6 @@
-# M2K Paper Trading (1D) — updated 2026-12-06T20:18:26.911021+00:00
+# M2K Paper Trading (1D) — updated 2026-12-06T23:18:58.724116+00:00
 
-Latest bar: 2026-12-04 00:00:00 · 2,387 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-06 00:00:00 · 2,388 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
@@ -10,7 +10,7 @@ Latest bar: 2026-12-04 00:00:00 · 2,387 bars of history · $100,000 starting ca
 | Bollinger_Reversion(20,2sd) | FLAT | $105,814 | +5.8% | 0.38 | 87 |
 | Keltner_Breakout(20,m=2.0) | SHORT | $103,325 | +3.3% | 0.17 | 33 |
 | ZScore_Reversion(20,z=2.0) | FLAT | $103,148 | +3.1% | 0.23 | 93 |
-| Stochastic_Reversion(14,20/80) | FLAT | $102,230 | +2.2% | 0.17 | 88 |
+| Stochastic_Reversion(14,20/80) | SHORT | $102,228 | +2.2% | 0.17 | 89 |
 | Donchian_Breakout(20) | FLAT | $101,661 | +1.7% | 0.12 | 32 |
 | MACD_Momentum(12/26/9) | FLAT | $101,059 | +1.1% | 0.06 | 175 |
 | Opening_Range_Breakout(6) | FLAT | $100,000 | +0.0% | — | 0 |
