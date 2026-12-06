@@ -1,10 +1,10 @@
-# SOL/USDT Paper Trading (1D) — updated 2026-12-06T17:03:36.688826+00:00
+# SOL/USDT Paper Trading (1D) — updated 2026-12-06T20:17:44.774806+00:00
 
 Latest bar: 2026-12-06 00:00:00 · 2,057 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $192,769 | +92.8% | — | 1 |
+| *Buy & Hold (benchmark)* | — | $192,027 | +92.0% | — | 1 |
 | ZScore_Reversion(20,z=2.0) | FLAT | $135,384 | +35.4% | 0.29 | 3 |
 | Parabolic_SAR(af=0.02,max=0.2) | FLAT | $129,158 | +29.2% | 0.39 | 1 |
 | TPO_Reversion(60,p=5) | FLAT | $128,208 | +28.2% | 0.43 | 6 |
