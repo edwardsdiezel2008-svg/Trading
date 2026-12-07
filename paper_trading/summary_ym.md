@@ -1,14 +1,14 @@
-# MYM Paper Trading (1D) — updated 2026-12-07T07:58:28.596840+00:00
+# MYM Paper Trading (1D) — updated 2026-12-07T11:18:35.877108+00:00
 
 Latest bar: 2026-12-07 00:00:00 · 2,616 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $275,092 | +175.1% | — | 1 |
+| *Buy & Hold (benchmark)* | — | $275,829 | +175.8% | — | 1 |
 | RSI_Reversion(14,30/70) | FLAT | $104,665 | +4.7% | 0.43 | 74 |
 | Bollinger_Reversion(20,2sd) | FLAT | $103,760 | +3.8% | 0.18 | 88 |
 | Parabolic_SAR(af=0.02,max=0.2) | FLAT | $103,716 | +3.7% | 0.19 | 162 |
-| Stochastic_Reversion(14,20/80) | SHORT | $102,957 | +3.0% | 0.16 | 99 |
+| Stochastic_Reversion(14,20/80) | SHORT | $102,889 | +2.9% | 0.16 | 99 |
 | VolProfile_Reversion(30) | FLAT | $100,702 | +0.7% | 0.05 | 278 |
 | MACD_Momentum(12/26/9) | FLAT | $100,570 | +0.6% | 0.04 | 103 |
 | Keltner_Breakout(20,m=2.0) | FLAT | $100,263 | +0.3% | 0.02 | 27 |
