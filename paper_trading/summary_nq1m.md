@@ -1,11 +1,11 @@
-# MNQ Paper Trading (1min) — updated 2026-12-08T11:19:53.206492+00:00
+# MNQ Paper Trading (1min) — updated 2026-12-08T14:19:41.366786+00:00
 
-Latest bar: 2026-12-08 11:07:00 · 119,695 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-08 14:07:00 · 119,875 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $91,853 | -8.1% | — | 1 |
-| ORB_ATR_Target(6,1.5xATR) | FLAT | $105,380 | +5.4% | 1.04 | 1000 |
+| *Buy & Hold (benchmark)* | — | $91,684 | -8.3% | — | 1 |
+| ORB_ATR_Target(6,1.5xATR) | FLAT | $105,338 | +5.3% | 1.03 | 1001 |
 | VWAP_Reversion(20,2%) | FLAT | $100,000 | +0.0% | — | 0 |
 | Opening_Range_Breakout(6) | FLAT | $98,186 | -1.8% | -0.65 | 63 |
 | Stochastic_Reversion(14,20/80) | FLAT | $96,408 | -3.6% | -1.28 | 2197 |
@@ -13,9 +13,9 @@ Latest bar: 2026-12-08 11:07:00 · 119,695 bars of history · $100,000 starting 
 | Keltner_Breakout(20,m=2.0) | FLAT | $96,360 | -3.6% | -1.97 | 177 |
 | MA_Crossover(10/50) | FLAT | $96,294 | -3.7% | -2.03 | 301 |
 | Supertrend(10,m=3.0) | FLAT | $96,290 | -3.7% | -2.02 | 295 |
-| Inside_Bar_Breakout(0.6) | FLAT | $96,200 | -3.8% | -1.18 | 412 |
+| Inside_Bar_Breakout(0.6) | FLAT | $96,200 | -3.8% | -1.17 | 412 |
 | ATR_Vol_Breakout(14,k=1.5) | FLAT | $96,186 | -3.8% | -1.21 | 685 |
-| Parabolic_SAR(af=0.02,max=0.2) | FLAT | $95,984 | -4.0% | -2.20 | 859 |
+| Parabolic_SAR(af=0.02,max=0.2) | FLAT | $95,984 | -4.0% | -2.19 | 859 |
 | Donchian_Breakout(20) | FLAT | $95,984 | -4.0% | -1.86 | 379 |
 | Bollinger_Reversion(20,2sd) | FLAT | $95,662 | -4.3% | -1.55 | 1660 |
 | CCI_Reversion(20,100) | FLAT | $95,427 | -4.6% | -1.75 | 3923 |
