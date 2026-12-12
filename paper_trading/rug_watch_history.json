@@ -1,10 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-11-23T13:44:58.519016+00:00",
-      "flagged": {}
-    },
-    {
       "timestamp": "2026-11-23T16:22:39.353780+00:00",
       "flagged": {}
     },
@@ -993,6 +989,13 @@
       "flagged": {
         "MOGUSD": "severe",
         "PONKEUSD": "elevated"
+      }
+    },
+    {
+      "timestamp": "2026-12-12T21:20:02.430767+00:00",
+      "flagged": {
+        "MOGUSD": "elevated",
+        "PONKEUSD": "severe"
       }
     }
   ]
