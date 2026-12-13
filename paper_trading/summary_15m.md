@@ -1,10 +1,10 @@
-# BTC/USDT Paper Trading (15min) — updated 2026-12-13T16:17:39.191518+00:00
+# BTC/USDT Paper Trading (15min) — updated 2026-12-13T17:29:33.923481+00:00
 
-Latest bar: 2026-12-13 16:15:00 · 12,401 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-13 17:15:00 · 12,405 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $74,157 | -25.8% | — | 1 |
+| *Buy & Hold (benchmark)* | — | $74,132 | -25.9% | — | 1 |
 | Keltner_Breakout(20,m=2.0) | FLAT | $119,197 | +19.2% | 1.33 | 14 |
 | Supertrend(10,m=3.0) | FLAT | $118,407 | +18.4% | 1.40 | 11 |
 | MA_Crossover(10/50) | FLAT | $115,725 | +15.7% | 1.35 | 14 |
