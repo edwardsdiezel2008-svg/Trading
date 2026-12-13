@@ -1,4 +1,4 @@
-# MES Paper Trading (5min) — updated 2026-12-13T06:18:01.439788+00:00
+# MES Paper Trading (5min) — updated 2026-12-13T09:18:52.003424+00:00
 
 Latest bar: 2026-12-11 21:55:00 · 37,296 bars of history · $100,000 starting capital per strategy
 
