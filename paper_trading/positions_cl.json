@@ -2,7 +2,7 @@
   "symbol": "MCL",
   "freq": "1D",
   "leverage": 1.0,
-  "updated_at_utc": "2026-12-14T23:18:42.848922+00:00",
+  "updated_at_utc": "2026-12-15T02:19:28.754226+00:00",
   "latest_bar": "2026-12-14 00:00:00",
   "bar_count": 2621,
   "buy_and_hold_equity_curve": [
@@ -1004,7 +1004,7 @@
     ],
     [
       "2026-12-14 00:00:00",
-      185591.0
+      185423.16
     ]
   ],
   "strategies": {
@@ -6061,7 +6061,7 @@
     "Bollinger_Reversion(20,2sd)": {
       "position": 1,
       "position_label": "LONG",
-      "equity": 101929.8,
+      "equity": 101922.8,
       "max_drawdown": -0.0499,
       "open_trade": {
         "direction": 1,
@@ -7069,14 +7069,14 @@
         ],
         [
           "2026-12-14 00:00:00",
-          101929.8
+          101922.8
         ]
       ]
     },
     "ZScore_Reversion(20,z=2.0)": {
       "position": 1,
       "position_label": "LONG",
-      "equity": 106183.52,
+      "equity": 106176.52,
       "max_drawdown": -0.0325,
       "open_trade": {
         "direction": 1,
@@ -8084,7 +8084,7 @@
         ],
         [
           "2026-12-14 00:00:00",
-          106183.52
+          106176.52
         ]
       ]
     },
