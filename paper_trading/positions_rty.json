@@ -2,7 +2,7 @@
   "symbol": "M2K",
   "freq": "1D",
   "leverage": 1.0,
-  "updated_at_utc": "2026-12-15T08:18:28.456246+00:00",
+  "updated_at_utc": "2026-12-15T11:19:24.544884+00:00",
   "latest_bar": "2026-12-15 00:00:00",
   "bar_count": 2396,
   "buy_and_hold_equity_curve": [
@@ -1004,7 +1004,7 @@
     ],
     [
       "2026-12-15 00:00:00",
-      188599.43
+      188336.78
     ]
   ],
   "strategies": {
@@ -4041,7 +4041,7 @@
     "Parabolic_SAR(af=0.02,max=0.2)": {
       "position": -1,
       "position_label": "SHORT",
-      "equity": 107006.69,
+      "equity": 107025.19,
       "max_drawdown": -0.0444,
       "open_trade": {
         "direction": -1,
@@ -5049,7 +5049,7 @@
         ],
         [
           "2026-12-15 00:00:00",
-          107006.69
+          107025.19
         ]
       ]
     },
@@ -8086,7 +8086,7 @@
     "Stochastic_Reversion(14,20/80)": {
       "position": 1,
       "position_label": "LONG",
-      "equity": 102871.5,
+      "equity": 102853.0,
       "max_drawdown": -0.0353,
       "open_trade": {
         "direction": 1,
@@ -9094,7 +9094,7 @@
         ],
         [
           "2026-12-15 00:00:00",
-          102871.5
+          102853.0
         ]
       ]
     },
@@ -12131,7 +12131,7 @@
     "Keltner_Breakout(20,m=2.0)": {
       "position": -1,
       "position_label": "SHORT",
-      "equity": 103908.9,
+      "equity": 103927.4,
       "max_drawdown": -0.0428,
       "open_trade": {
         "direction": -1,
@@ -13139,14 +13139,14 @@
         ],
         [
           "2026-12-15 00:00:00",
-          103908.9
+          103927.4
         ]
       ]
     },
     "VWAP_Reversion(20,2%)": {
       "position": 1,
       "position_label": "LONG",
-      "equity": 107786.7,
+      "equity": 107768.2,
       "max_drawdown": -0.0337,
       "open_trade": {
         "direction": 1,
@@ -14154,7 +14154,7 @@
         ],
         [
           "2026-12-15 00:00:00",
-          107786.7
+          107768.2
         ]
       ]
     },
@@ -18201,7 +18201,7 @@
     "VolProfile_Reversion(30)": {
       "position": 1,
       "position_label": "LONG",
-      "equity": 99200.4,
+      "equity": 99181.9,
       "max_drawdown": -0.0472,
       "open_trade": {
         "direction": 1,
@@ -19209,14 +19209,14 @@
         ],
         [
           "2026-12-15 00:00:00",
-          99200.4
+          99181.9
         ]
       ]
     },
     "TPO_Reversion(60,p=5)": {
       "position": 1,
       "position_label": "LONG",
-      "equity": 100069.9,
+      "equity": 100051.4,
       "max_drawdown": -0.0469,
       "open_trade": {
         "direction": 1,
@@ -20224,7 +20224,7 @@
         ],
         [
           "2026-12-15 00:00:00",
-          100069.9
+          100051.4
         ]
       ]
     }
