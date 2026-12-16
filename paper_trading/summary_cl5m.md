@@ -1,6 +1,6 @@
-# MCL Paper Trading (5min) — updated 2026-12-16T20:19:56.187085+00:00
+# MCL Paper Trading (5min) — updated 2026-12-16T21:44:20.332894+00:00
 
-Latest bar: 2026-12-16 20:05:00 · 38,209 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-16 21:30:00 · 38,226 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
@@ -13,10 +13,10 @@ Latest bar: 2026-12-16 20:05:00 · 38,209 bars of history · $100,000 starting c
 | VWAP_Reversion(20,2%) | FLAT | $100,179 | +0.2% | 0.29 | 22 |
 | ATR_Vol_Breakout(14,k=1.5) | SHORT | $100,088 | +0.1% | 0.03 | 745 |
 | RSI_Reversion(14,30/70) | FLAT | $99,697 | -0.3% | -0.15 | 1140 |
-| ZScore_Reversion(20,z=2.0) | SHORT | $99,400 | -0.6% | -0.18 | 1513 |
-| Bollinger_Reversion(20,2sd) | SHORT | $98,749 | -1.3% | -0.37 | 1345 |
+| ZScore_Reversion(20,z=2.0) | FLAT | $99,400 | -0.6% | -0.18 | 1513 |
+| Bollinger_Reversion(20,2sd) | FLAT | $98,751 | -1.2% | -0.37 | 1345 |
 | Opening_Range_Breakout(6) | LONG | $98,235 | -1.8% | -0.40 | 366 |
-| Stochastic_Reversion(14,20/80) | FLAT | $96,890 | -3.1% | -1.04 | 1345 |
+| Stochastic_Reversion(14,20/80) | FLAT | $96,887 | -3.1% | -1.04 | 1346 |
 | CCI_Reversion(20,100) | FLAT | $95,601 | -4.4% | -1.60 | 2721 |
 | VolProfile_Reversion(30) | FLAT | $95,430 | -4.6% | -1.65 | 3991 |
 | Parabolic_SAR(af=0.02,max=0.2) | FLAT | $95,272 | -4.7% | -1.42 | 1742 |
