@@ -1,11 +1,11 @@
-# MNQ Paper Trading (1min) — updated 2026-12-16T07:21:16.627847+00:00
+# MNQ Paper Trading (1min) — updated 2026-12-16T11:20:14.964793+00:00
 
-Latest bar: 2026-12-16 07:07:00 · 127,670 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-16 11:07:00 · 127,910 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $90,547 | -9.5% | — | 1 |
-| ORB_ATR_Target(6,1.5xATR) | SHORT | $103,516 | +3.5% | 0.64 | 1092 |
+| *Buy & Hold (benchmark)* | — | $90,468 | -9.5% | — | 1 |
+| ORB_ATR_Target(6,1.5xATR) | SHORT | $103,515 | +3.5% | 0.64 | 1092 |
 | VWAP_Reversion(20,2%) | FLAT | $100,000 | +0.0% | — | 0 |
 | Opening_Range_Breakout(6) | FLAT | $98,186 | -1.8% | -0.63 | 63 |
 | Stochastic_Reversion(14,20/80) | FLAT | $96,408 | -3.6% | -1.24 | 2197 |
@@ -15,12 +15,12 @@ Latest bar: 2026-12-16 07:07:00 · 127,670 bars of history · $100,000 starting 
 | Supertrend(10,m=3.0) | FLAT | $96,290 | -3.7% | -1.96 | 295 |
 | Inside_Bar_Breakout(0.6) | FLAT | $96,200 | -3.8% | -1.14 | 412 |
 | ATR_Vol_Breakout(14,k=1.5) | FLAT | $96,186 | -3.8% | -1.17 | 685 |
-| Parabolic_SAR(af=0.02,max=0.2) | FLAT | $95,984 | -4.0% | -2.13 | 859 |
-| Donchian_Breakout(20) | FLAT | $95,984 | -4.0% | -1.81 | 379 |
+| Parabolic_SAR(af=0.02,max=0.2) | FLAT | $95,984 | -4.0% | -2.12 | 859 |
+| Donchian_Breakout(20) | FLAT | $95,984 | -4.0% | -1.80 | 379 |
 | Bollinger_Reversion(20,2sd) | FLAT | $95,662 | -4.3% | -1.50 | 1660 |
 | CCI_Reversion(20,100) | FLAT | $95,427 | -4.6% | -1.70 | 3923 |
 | Engulfing_Reversal(0.3) | FLAT | $95,249 | -4.8% | -1.86 | 1171 |
 | ZScore_Reversion(20,z=2.0) | FLAT | $95,234 | -4.8% | -1.13 | 3523 |
-| RSI_Reversion(14,30/70) | FLAT | $95,214 | -4.8% | -2.86 | 1594 |
+| RSI_Reversion(14,30/70) | FLAT | $95,214 | -4.8% | -2.85 | 1594 |
 | MACD_Momentum(12/26/9) | FLAT | $95,194 | -4.8% | -1.95 | 1389 |
 | TPO_Reversion(60,p=5) | FLAT | $95,112 | -4.9% | -1.75 | 3487 |

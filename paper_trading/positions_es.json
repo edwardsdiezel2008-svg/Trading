@@ -2,7 +2,7 @@
   "symbol": "MES",
   "freq": "1D",
   "leverage": 1.0,
-  "updated_at_utc": "2026-12-16T07:18:39.330321+00:00",
+  "updated_at_utc": "2026-12-16T11:18:24.695623+00:00",
   "latest_bar": "2026-12-16 00:00:00",
   "bar_count": 2624,
   "buy_and_hold_equity_curve": [
@@ -1004,14 +1004,14 @@
     ],
     [
       "2026-12-16 00:00:00",
-      321942.24
+      321723.62
     ]
   ],
   "strategies": {
     "MA_Crossover(10/50)": {
       "position": -1,
       "position_label": "SHORT",
-      "equity": 107654.0,
+      "equity": 107677.75,
       "max_drawdown": -0.0465,
       "open_trade": {
         "direction": -1,
@@ -2019,7 +2019,7 @@
         ],
         [
           "2026-12-16 00:00:00",
-          107654.0
+          107677.75
         ]
       ]
     },
@@ -5056,7 +5056,7 @@
     "RSI_Reversion(14,30/70)": {
       "position": 1,
       "position_label": "LONG",
-      "equity": 107121.75,
+      "equity": 107098.0,
       "max_drawdown": -0.0137,
       "open_trade": {
         "direction": 1,
@@ -6064,7 +6064,7 @@
         ],
         [
           "2026-12-16 00:00:00",
-          107121.75
+          107098.0
         ]
       ]
     },
@@ -18191,7 +18191,7 @@
     "VolProfile_Reversion(30)": {
       "position": 1,
       "position_label": "LONG",
-      "equity": 102699.75,
+      "equity": 102676.0,
       "max_drawdown": -0.0451,
       "open_trade": {
         "direction": 1,
@@ -19199,7 +19199,7 @@
         ],
         [
           "2026-12-16 00:00:00",
-          102699.75
+          102676.0
         ]
       ]
     },
