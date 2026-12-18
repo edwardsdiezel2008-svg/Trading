@@ -1,12 +1,12 @@
-# MES Paper Trading (1D) — updated 2026-12-18T18:52:14.388768+00:00
+# MES Paper Trading (1D) — updated 2026-12-18T22:00:29.117022+00:00
 
 Latest bar: 2026-12-18 00:00:00 · 2,626 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $338,672 | +238.7% | — | 1 |
+| *Buy & Hold (benchmark)* | — | $339,213 | +239.2% | — | 1 |
 | RSI_Reversion(14,30/70) | FLAT | $107,358 | +7.4% | 0.54 | 86 |
-| MA_Crossover(10/50) | SHORT | $105,836 | +5.8% | 0.17 | 63 |
+| MA_Crossover(10/50) | SHORT | $105,778 | +5.8% | 0.17 | 63 |
 | Parabolic_SAR(af=0.02,max=0.2) | FLAT | $103,928 | +3.9% | 0.20 | 140 |
 | VolProfile_Reversion(30) | FLAT | $102,930 | +2.9% | 0.12 | 287 |
 | Donchian_Breakout(20) | FLAT | $101,290 | +1.3% | 0.07 | 29 |
