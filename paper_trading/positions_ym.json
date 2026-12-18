@@ -2,7 +2,7 @@
   "symbol": "MYM",
   "freq": "1D",
   "leverage": 1.0,
-  "updated_at_utc": "2026-12-18T12:35:39.144151+00:00",
+  "updated_at_utc": "2026-12-18T13:49:03.235231+00:00",
   "latest_bar": "2026-12-18 00:00:00",
   "bar_count": 2626,
   "buy_and_hold_equity_curve": [
@@ -1004,7 +1004,7 @@
     ],
     [
       "2026-12-18 00:00:00",
-      267905.92
+      267342.29
     ]
   ],
   "strategies": {
@@ -6061,7 +6061,7 @@
     "Bollinger_Reversion(20,2sd)": {
       "position": 1,
       "position_label": "LONG",
-      "equity": 104152.5,
+      "equity": 104100.5,
       "max_drawdown": -0.044,
       "open_trade": {
         "direction": 1,
@@ -7069,7 +7069,7 @@
         ],
         [
           "2026-12-18 00:00:00",
-          104152.5
+          104100.5
         ]
       ]
     },
@@ -8086,7 +8086,7 @@
     "Stochastic_Reversion(14,20/80)": {
       "position": 1,
       "position_label": "LONG",
-      "equity": 103863.0,
+      "equity": 103811.0,
       "max_drawdown": -0.0433,
       "open_trade": {
         "direction": 1,
@@ -9094,7 +9094,7 @@
         ],
         [
           "2026-12-18 00:00:00",
-          103863.0
+          103811.0
         ]
       ]
     },
@@ -18191,7 +18191,7 @@
     "VolProfile_Reversion(30)": {
       "position": 0,
       "position_label": "FLAT",
-      "equity": 101115.0,
+      "equity": 100565.5,
       "max_drawdown": -0.0491,
       "open_trade": null,
       "as_of": "2026-12-18 00:00:00",
@@ -19194,7 +19194,7 @@
         ],
         [
           "2026-12-18 00:00:00",
-          101115.0
+          100565.5
         ]
       ]
     },
