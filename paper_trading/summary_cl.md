@@ -1,17 +1,17 @@
-# MCL Paper Trading (1D) — updated 2026-12-18T03:39:14.581047+00:00
+# MCL Paper Trading (1D) — updated 2026-12-18T06:32:21.219039+00:00
 
-Latest bar: 2026-12-17 00:00:00 · 2,624 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-18 00:00:00 · 2,625 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $193,455 | +93.5% | — | 1 |
-| ZScore_Reversion(20,z=2.0) | LONG | $106,512 | +6.5% | 0.30 | 99 |
+| *Buy & Hold (benchmark)* | — | $193,095 | +93.1% | — | 1 |
+| ZScore_Reversion(20,z=2.0) | FLAT | $106,508 | +6.5% | 0.30 | 99 |
 | Parabolic_SAR(af=0.02,max=0.2) | FLAT | $106,325 | +6.3% | 0.26 | 89 |
 | RSI_Reversion(14,30/70) | FLAT | $105,182 | +5.2% | 0.33 | 68 |
 | ATR_Vol_Breakout(14,k=1.5) | FLAT | $103,759 | +3.8% | 0.15 | 17 |
 | Inside_Bar_Breakout(0.6) | FLAT | $103,726 | +3.7% | 0.16 | 7 |
 | Supertrend(10,m=3.0) | FLAT | $103,044 | +3.0% | 0.13 | 27 |
-| Bollinger_Reversion(20,2sd) | LONG | $102,258 | +2.3% | 0.10 | 85 |
+| Bollinger_Reversion(20,2sd) | LONG | $102,243 | +2.2% | 0.10 | 85 |
 | Donchian_Breakout(20) | FLAT | $101,920 | +1.9% | 0.09 | 24 |
 | Keltner_Breakout(20,m=2.0) | FLAT | $101,045 | +1.0% | 0.05 | 16 |
 | MA_Crossover(10/50) | FLAT | $100,334 | +0.3% | 0.03 | 33 |
@@ -20,7 +20,7 @@ Latest bar: 2026-12-17 00:00:00 · 2,624 bars of history · $100,000 starting ca
 | Engulfing_Reversal(0.3) | FLAT | $99,116 | -0.9% | -0.02 | 38 |
 | MACD_Momentum(12/26/9) | FLAT | $97,601 | -2.4% | -0.11 | 74 |
 | VWAP_Reversion(20,2%) | FLAT | $95,497 | -4.5% | -0.43 | 58 |
-| CCI_Reversion(20,100) | FLAT | $95,100 | -4.9% | -0.61 | 83 |
+| CCI_Reversion(20,100) | FLAT | $95,100 | -4.9% | -0.60 | 83 |
 | VolProfile_Reversion(30) | FLAT | $93,666 | -6.3% | -0.33 | 87 |
 | Stochastic_Reversion(14,20/80) | FLAT | $91,895 | -8.1% | -0.41 | 39 |
 | TPO_Reversion(60,p=5) | FLAT | $90,816 | -9.2% | -0.47 | 59 |
