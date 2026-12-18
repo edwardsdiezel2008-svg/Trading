@@ -1,17 +1,17 @@
-# MYM Paper Trading (5min) — updated 2026-12-18T00:19:21.754541+00:00
+# MYM Paper Trading (5min) — updated 2026-12-18T00:38:38.010501+00:00
 
-Latest bar: 2026-12-18 00:05:00 · 38,510 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-18 00:25:00 · 38,514 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $96,678 | -3.3% | — | 1 |
-| Opening_Range_Breakout(6) | LONG | $101,888 | +1.9% | 0.58 | 264 |
-| MA_Crossover(10/50) | LONG | $100,829 | +0.8% | 0.23 | 992 |
+| *Buy & Hold (benchmark)* | — | $96,737 | -3.3% | — | 1 |
+| Opening_Range_Breakout(6) | LONG | $101,902 | +1.9% | 0.58 | 264 |
+| MA_Crossover(10/50) | LONG | $100,844 | +0.8% | 0.23 | 992 |
 | ORB_ATR_Target(6,1.5xATR) | FLAT | $100,494 | +0.5% | 0.28 | 593 |
-| Donchian_Breakout(20) | SHORT | $100,014 | +0.0% | 0.01 | 904 |
 | VWAP_Reversion(20,2%) | FLAT | $100,000 | +0.0% | — | 0 |
-| Inside_Bar_Breakout(0.6) | SHORT | $98,129 | -1.9% | -0.50 | 421 |
-| ATR_Vol_Breakout(14,k=1.5) | LONG | $97,358 | -2.6% | -0.70 | 835 |
+| Donchian_Breakout(20) | SHORT | $99,999 | -0.0% | 0.01 | 904 |
+| Inside_Bar_Breakout(0.6) | LONG | $98,094 | -1.9% | -0.51 | 422 |
+| ATR_Vol_Breakout(14,k=1.5) | LONG | $97,374 | -2.6% | -0.69 | 835 |
 | Keltner_Breakout(20,m=2.0) | FLAT | $96,684 | -3.3% | -1.19 | 451 |
 | RSI_Reversion(14,30/70) | FLAT | $95,972 | -4.0% | -2.68 | 1123 |
 | Supertrend(10,m=3.0) | FLAT | $95,730 | -4.3% | -1.79 | 545 |
