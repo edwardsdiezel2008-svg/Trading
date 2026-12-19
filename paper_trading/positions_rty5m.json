@@ -2,7 +2,7 @@
   "symbol": "M2K",
   "freq": "5min",
   "leverage": 1.0,
-  "updated_at_utc": "2026-12-19T05:05:52.204631+00:00",
+  "updated_at_utc": "2026-12-19T07:51:08.284944+00:00",
   "latest_bar": "2026-12-18 21:55:00",
   "bar_count": 38652,
   "buy_and_hold_equity_curve": [
@@ -1004,14 +1004,14 @@
     ],
     [
       "2026-12-18 21:55:00",
-      92701.21
+      92643.03
     ]
   ],
   "strategies": {
     "MA_Crossover(10/50)": {
       "position": -1,
       "position_label": "SHORT",
-      "equity": 99055.1,
+      "equity": 99063.61,
       "max_drawdown": -0.044,
       "open_trade": {
         "direction": -1,
@@ -2019,14 +2019,14 @@
         ],
         [
           "2026-12-18 21:55:00",
-          99055.1
+          99063.61
         ]
       ]
     },
     "Donchian_Breakout(20)": {
       "position": 1,
       "position_label": "LONG",
-      "equity": 97347.77,
+      "equity": 97339.26,
       "max_drawdown": -0.047,
       "open_trade": {
         "direction": 1,
@@ -3034,7 +3034,7 @@
         ],
         [
           "2026-12-18 21:55:00",
-          97347.77
+          97339.26
         ]
       ]
     },
@@ -10111,7 +10111,7 @@
     "ATR_Vol_Breakout(14,k=1.5)": {
       "position": -1,
       "position_label": "SHORT",
-      "equity": 96224.2,
+      "equity": 96232.7,
       "max_drawdown": -0.0461,
       "open_trade": {
         "direction": -1,
@@ -11119,7 +11119,7 @@
         ],
         [
           "2026-12-18 21:55:00",
-          96224.2
+          96232.7
         ]
       ]
     },
@@ -15166,7 +15166,7 @@
     "Inside_Bar_Breakout(0.6)": {
       "position": 1,
       "position_label": "LONG",
-      "equity": 101013.68,
+      "equity": 101005.18,
       "max_drawdown": -0.0169,
       "open_trade": {
         "direction": 1,
@@ -16174,14 +16174,14 @@
         ],
         [
           "2026-12-18 21:55:00",
-          101013.68
+          101005.18
         ]
       ]
     },
     "Opening_Range_Breakout(6)": {
       "position": 1,
       "position_label": "LONG",
-      "equity": 98344.71,
+      "equity": 98336.21,
       "max_drawdown": -0.044,
       "open_trade": {
         "direction": 1,
@@ -17189,7 +17189,7 @@
         ],
         [
           "2026-12-18 21:55:00",
-          98344.71
+          98336.21
         ]
       ]
     },

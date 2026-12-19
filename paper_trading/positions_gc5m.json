@@ -2,7 +2,7 @@
   "symbol": "MGC",
   "freq": "5min",
   "leverage": 1.0,
-  "updated_at_utc": "2026-12-19T05:05:41.982933+00:00",
+  "updated_at_utc": "2026-12-19T07:50:51.851406+00:00",
   "latest_bar": "2026-12-18 21:55:00",
   "bar_count": 38782,
   "buy_and_hold_equity_curve": [
@@ -1004,7 +1004,7 @@
     ],
     [
       "2026-12-18 21:55:00",
-      80497.21
+      80558.53
     ]
   ],
   "strategies": {
@@ -10101,7 +10101,7 @@
     "ATR_Vol_Breakout(14,k=1.5)": {
       "position": 1,
       "position_label": "LONG",
-      "equity": 106208.04,
+      "equity": 106236.04,
       "max_drawdown": -0.0371,
       "open_trade": {
         "direction": 1,
@@ -11109,14 +11109,14 @@
         ],
         [
           "2026-12-18 21:55:00",
-          106208.04
+          106236.04
         ]
       ]
     },
     "Supertrend(10,m=3.0)": {
       "position": 1,
       "position_label": "LONG",
-      "equity": 106643.22,
+      "equity": 106671.22,
       "max_drawdown": -0.0382,
       "open_trade": {
         "direction": 1,
@@ -12124,7 +12124,7 @@
         ],
         [
           "2026-12-18 21:55:00",
-          106643.22
+          106671.22
         ]
       ]
     },
@@ -17181,7 +17181,7 @@
     "ORB_ATR_Target(6,1.5xATR)": {
       "position": 1,
       "position_label": "LONG",
-      "equity": 107879.4,
+      "equity": 107907.39,
       "max_drawdown": -0.0434,
       "open_trade": {
         "direction": 1,
@@ -18189,7 +18189,7 @@
         ],
         [
           "2026-12-18 21:55:00",
-          107879.4
+          107907.39
         ]
       ]
     },
