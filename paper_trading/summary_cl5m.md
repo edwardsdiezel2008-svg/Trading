@@ -1,22 +1,22 @@
-# MCL Paper Trading (5min) — updated 2026-12-21T11:53:33.673668+00:00
+# MCL Paper Trading (5min) — updated 2026-12-21T14:58:28.604315+00:00
 
-Latest bar: 2026-12-21 11:40:00 · 38,934 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-21 14:45:00 · 38,971 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $90,425 | -9.6% | — | 1 |
-| Donchian_Breakout(20) | LONG | $103,375 | +3.4% | 0.77 | 883 |
-| MA_Crossover(10/50) | LONG | $101,259 | +1.3% | 0.29 | 1022 |
-| Keltner_Breakout(20,m=2.0) | LONG | $100,837 | +0.8% | 0.20 | 572 |
-| Supertrend(10,m=3.0) | LONG | $100,566 | +0.6% | 0.14 | 1001 |
-| ORB_ATR_Target(6,1.5xATR) | FLAT | $100,236 | +0.2% | 0.09 | 828 |
+| *Buy & Hold (benchmark)* | — | $91,128 | -8.9% | — | 1 |
+| Donchian_Breakout(20) | LONG | $103,438 | +3.4% | 0.78 | 883 |
+| MA_Crossover(10/50) | LONG | $101,322 | +1.3% | 0.31 | 1022 |
+| Keltner_Breakout(20,m=2.0) | LONG | $100,900 | +0.9% | 0.21 | 572 |
+| Supertrend(10,m=3.0) | LONG | $100,629 | +0.6% | 0.15 | 1001 |
+| ORB_ATR_Target(6,1.5xATR) | FLAT | $100,270 | +0.3% | 0.10 | 829 |
 | VWAP_Reversion(20,2%) | FLAT | $100,179 | +0.2% | 0.29 | 22 |
-| ATR_Vol_Breakout(14,k=1.5) | SHORT | $100,112 | +0.1% | 0.04 | 763 |
-| RSI_Reversion(14,30/70) | FLAT | $99,756 | -0.2% | -0.12 | 1157 |
-| ZScore_Reversion(20,z=2.0) | SHORT | $99,196 | -0.8% | -0.24 | 1536 |
-| Bollinger_Reversion(20,2sd) | SHORT | $98,531 | -1.5% | -0.43 | 1364 |
-| Opening_Range_Breakout(6) | SHORT | $98,056 | -1.9% | -0.44 | 377 |
-| Stochastic_Reversion(14,20/80) | SHORT | $96,902 | -3.1% | -1.02 | 1375 |
+| ATR_Vol_Breakout(14,k=1.5) | LONG | $100,066 | +0.1% | 0.03 | 764 |
+| RSI_Reversion(14,30/70) | FLAT | $99,759 | -0.2% | -0.12 | 1159 |
+| ZScore_Reversion(20,z=2.0) | FLAT | $99,198 | -0.8% | -0.24 | 1538 |
+| Bollinger_Reversion(20,2sd) | FLAT | $98,467 | -1.5% | -0.45 | 1364 |
+| Opening_Range_Breakout(6) | FLAT | $98,069 | -1.9% | -0.44 | 378 |
+| Stochastic_Reversion(14,20/80) | FLAT | $96,952 | -3.0% | -1.00 | 1377 |
 | CCI_Reversion(20,100) | FLAT | $95,618 | -4.4% | -1.58 | 2719 |
 | VolProfile_Reversion(30) | FLAT | $95,432 | -4.6% | -1.63 | 3993 |
 | TPO_Reversion(60,p=5) | FLAT | $95,272 | -4.7% | -1.53 | 2653 |
