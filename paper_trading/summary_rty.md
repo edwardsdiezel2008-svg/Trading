@@ -1,22 +1,22 @@
-# M2K Paper Trading (1D) — updated 2026-12-20T22:20:22.260562+00:00
+# M2K Paper Trading (1D) — updated 2026-12-21T01:20:25.773103+00:00
 
-Latest bar: 2026-12-18 00:00:00 · 2,399 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-20 00:00:00 · 2,400 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $192,191 | +92.2% | — | 1 |
-| VWAP_Reversion(20,2%) | LONG | $108,040 | +8.0% | 0.45 | 149 |
-| Parabolic_SAR(af=0.02,max=0.2) | SHORT | $106,754 | +6.8% | 0.34 | 234 |
-| Bollinger_Reversion(20,2sd) | LONG | $106,396 | +6.4% | 0.41 | 88 |
-| ZScore_Reversion(20,z=2.0) | LONG | $103,730 | +3.7% | 0.27 | 94 |
-| Keltner_Breakout(20,m=2.0) | SHORT | $103,656 | +3.7% | 0.19 | 33 |
-| Stochastic_Reversion(14,20/80) | LONG | $103,124 | +3.1% | 0.23 | 90 |
+| *Buy & Hold (benchmark)* | — | $192,241 | +92.2% | — | 1 |
+| VWAP_Reversion(20,2%) | LONG | $108,043 | +8.0% | 0.45 | 149 |
+| Parabolic_SAR(af=0.02,max=0.2) | SHORT | $106,750 | +6.8% | 0.34 | 234 |
+| Bollinger_Reversion(20,2sd) | LONG | $106,399 | +6.4% | 0.41 | 88 |
+| ZScore_Reversion(20,z=2.0) | LONG | $103,733 | +3.7% | 0.27 | 94 |
+| Keltner_Breakout(20,m=2.0) | SHORT | $103,652 | +3.7% | 0.19 | 33 |
+| Stochastic_Reversion(14,20/80) | LONG | $103,128 | +3.1% | 0.23 | 90 |
 | Donchian_Breakout(20) | FLAT | $101,661 | +1.7% | 0.12 | 32 |
 | MACD_Momentum(12/26/9) | FLAT | $101,059 | +1.1% | 0.06 | 175 |
-| TPO_Reversion(60,p=5) | FLAT | $100,215 | +0.2% | 0.02 | 168 |
+| TPO_Reversion(60,p=5) | FLAT | $100,127 | +0.1% | 0.02 | 168 |
 | Opening_Range_Breakout(6) | FLAT | $100,000 | +0.0% | — | 0 |
 | ORB_ATR_Target(6,1.5xATR) | FLAT | $100,000 | +0.0% | — | 0 |
-| VolProfile_Reversion(30) | FLAT | $99,454 | -0.5% | -0.04 | 233 |
+| VolProfile_Reversion(30) | FLAT | $99,366 | -0.6% | -0.04 | 233 |
 | RSI_Reversion(14,30/70) | FLAT | $98,566 | -1.4% | -0.17 | 66 |
 | ATR_Vol_Breakout(14,k=1.5) | FLAT | $98,321 | -1.7% | -0.16 | 11 |
 | MA_Crossover(10/50) | FLAT | $98,245 | -1.8% | -0.11 | 40 |
