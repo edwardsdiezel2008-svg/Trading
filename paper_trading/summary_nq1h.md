@@ -1,10 +1,10 @@
-# MNQ Paper Trading (1h) — updated 2026-12-21T01:22:16.600134+00:00
+# MNQ Paper Trading (1h) — updated 2026-12-21T02:02:16.612655+00:00
 
 Latest bar: 2026-12-21 01:00:00 · 15,829 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $154,289 | +54.3% | — | 1 |
+| *Buy & Hold (benchmark)* | — | $154,349 | +54.3% | — | 1 |
 | MACD_Momentum(12/26/9) | FLAT | $114,394 | +14.4% | 0.52 | 485 |
 | Keltner_Breakout(20,m=2.0) | FLAT | $106,737 | +6.7% | 0.28 | 100 |
 | ORB_ATR_Target(6,1.5xATR) | FLAT | $103,630 | +3.6% | 0.22 | 341 |
