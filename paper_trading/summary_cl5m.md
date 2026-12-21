@@ -1,21 +1,21 @@
-# MCL Paper Trading (5min) — updated 2026-12-21T17:59:15.035843+00:00
+# MCL Paper Trading (5min) — updated 2026-12-21T18:55:31.474875+00:00
 
-Latest bar: 2026-12-21 17:45:00 · 39,007 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-21 18:40:00 · 39,018 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $90,749 | -9.3% | — | 1 |
-| Donchian_Breakout(20) | SHORT | $103,097 | +3.1% | 0.71 | 886 |
-| MA_Crossover(10/50) | SHORT | $101,261 | +1.3% | 0.29 | 1021 |
-| Supertrend(10,m=3.0) | SHORT | $100,580 | +0.6% | 0.14 | 1004 |
-| Keltner_Breakout(20,m=2.0) | SHORT | $100,514 | +0.5% | 0.13 | 577 |
-| ORB_ATR_Target(6,1.5xATR) | SHORT | $100,229 | +0.2% | 0.09 | 830 |
+| *Buy & Hold (benchmark)* | — | $90,927 | -9.1% | — | 1 |
+| Donchian_Breakout(20) | LONG | $103,070 | +3.1% | 0.70 | 887 |
+| MA_Crossover(10/50) | LONG | $101,234 | +1.2% | 0.29 | 1022 |
+| Supertrend(10,m=3.0) | SHORT | $100,564 | +0.6% | 0.14 | 1004 |
+| Keltner_Breakout(20,m=2.0) | SHORT | $100,498 | +0.5% | 0.12 | 577 |
+| ORB_ATR_Target(6,1.5xATR) | SHORT | $100,213 | +0.2% | 0.08 | 830 |
 | VWAP_Reversion(20,2%) | FLAT | $100,185 | +0.2% | 0.30 | 22 |
-| ATR_Vol_Breakout(14,k=1.5) | LONG | $99,700 | -0.3% | -0.06 | 764 |
+| ATR_Vol_Breakout(14,k=1.5) | LONG | $99,716 | -0.3% | -0.05 | 764 |
 | RSI_Reversion(14,30/70) | FLAT | $99,660 | -0.3% | -0.17 | 1151 |
-| ZScore_Reversion(20,z=2.0) | FLAT | $99,628 | -0.4% | -0.11 | 1543 |
-| Bollinger_Reversion(20,2sd) | FLAT | $98,577 | -1.4% | -0.41 | 1364 |
-| Opening_Range_Breakout(6) | SHORT | $98,006 | -2.0% | -0.45 | 380 |
+| ZScore_Reversion(20,z=2.0) | SHORT | $99,622 | -0.4% | -0.11 | 1544 |
+| Bollinger_Reversion(20,2sd) | SHORT | $98,571 | -1.4% | -0.42 | 1365 |
+| Opening_Range_Breakout(6) | SHORT | $97,990 | -2.0% | -0.45 | 380 |
 | Stochastic_Reversion(14,20/80) | FLAT | $96,929 | -3.1% | -1.01 | 1377 |
 | CCI_Reversion(20,100) | FLAT | $95,615 | -4.4% | -1.58 | 2708 |
 | VolProfile_Reversion(30) | FLAT | $95,427 | -4.6% | -1.63 | 3992 |
