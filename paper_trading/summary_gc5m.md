@@ -1,15 +1,15 @@
-# MGC Paper Trading (5min) — updated 2026-12-21T02:01:11.121183+00:00
+# MGC Paper Trading (5min) — updated 2026-12-21T05:00:48.455009+00:00
 
-Latest bar: 2026-12-21 01:45:00 · 38,814 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-21 04:55:00 · 38,852 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $80,815 | -19.2% | — | 1 |
-| ORB_ATR_Target(6,1.5xATR) | FLAT | $107,993 | +8.0% | 1.29 | 858 |
-| Supertrend(10,m=3.0) | SHORT | $106,799 | +6.8% | 0.67 | 995 |
-| ATR_Vol_Breakout(14,k=1.5) | SHORT | $106,483 | +6.5% | 0.64 | 645 |
+| *Buy & Hold (benchmark)* | — | $80,716 | -19.3% | — | 1 |
+| ORB_ATR_Target(6,1.5xATR) | FLAT | $107,921 | +7.9% | 1.28 | 859 |
+| Supertrend(10,m=3.0) | LONG | $106,984 | +7.0% | 0.68 | 996 |
+| ATR_Vol_Breakout(14,k=1.5) | SHORT | $106,528 | +6.5% | 0.65 | 645 |
 | MA_Crossover(10/50) | FLAT | $105,078 | +5.1% | 0.61 | 725 |
-| RSI_Reversion(14,30/70) | FLAT | $102,743 | +2.7% | 0.66 | 1105 |
+| RSI_Reversion(14,30/70) | FLAT | $102,741 | +2.7% | 0.66 | 1107 |
 | Opening_Range_Breakout(6) | FLAT | $102,488 | +2.5% | 0.48 | 83 |
 | MACD_Momentum(12/26/9) | FLAT | $102,242 | +2.2% | 0.28 | 2216 |
 | Keltner_Breakout(20,m=2.0) | FLAT | $102,126 | +2.1% | 0.27 | 414 |
@@ -20,7 +20,7 @@ Latest bar: 2026-12-21 01:45:00 · 38,814 bars of history · $100,000 starting c
 | TPO_Reversion(60,p=5) | FLAT | $96,434 | -3.6% | -0.78 | 963 |
 | ZScore_Reversion(20,z=2.0) | FLAT | $96,365 | -3.6% | -0.77 | 604 |
 | VolProfile_Reversion(30) | FLAT | $96,347 | -3.7% | -0.69 | 2592 |
-| Engulfing_Reversal(0.3) | FLAT | $96,128 | -3.9% | -1.01 | 242 |
+| Engulfing_Reversal(0.3) | FLAT | $96,128 | -3.9% | -1.00 | 242 |
 | Stochastic_Reversion(14,20/80) | FLAT | $95,694 | -4.3% | -0.79 | 750 |
 | Bollinger_Reversion(20,2sd) | FLAT | $95,673 | -4.3% | -0.91 | 452 |
 | CCI_Reversion(20,100) | FLAT | $95,532 | -4.5% | -0.99 | 1259 |

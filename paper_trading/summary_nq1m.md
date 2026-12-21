@@ -1,11 +1,11 @@
-# MNQ Paper Trading (1min) — updated 2026-12-21T02:02:07.451578+00:00
+# MNQ Paper Trading (1min) — updated 2026-12-21T05:01:49.739366+00:00
 
-Latest bar: 2026-12-21 01:49:00 · 131,458 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-21 04:58:00 · 131,647 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $96,845 | -3.2% | — | 1 |
-| ORB_ATR_Target(6,1.5xATR) | SHORT | $104,134 | +4.1% | 0.73 | 1123 |
+| *Buy & Hold (benchmark)* | — | $97,554 | -2.4% | — | 1 |
+| ORB_ATR_Target(6,1.5xATR) | FLAT | $103,920 | +3.9% | 0.69 | 1123 |
 | VWAP_Reversion(20,2%) | FLAT | $100,000 | +0.0% | — | 0 |
 | Opening_Range_Breakout(6) | FLAT | $98,186 | -1.8% | -0.62 | 63 |
 | Stochastic_Reversion(14,20/80) | FLAT | $96,408 | -3.6% | -1.22 | 2197 |
@@ -15,12 +15,12 @@ Latest bar: 2026-12-21 01:49:00 · 131,458 bars of history · $100,000 starting 
 | Supertrend(10,m=3.0) | FLAT | $96,290 | -3.7% | -1.93 | 295 |
 | Inside_Bar_Breakout(0.6) | FLAT | $96,200 | -3.8% | -1.12 | 412 |
 | ATR_Vol_Breakout(14,k=1.5) | FLAT | $96,186 | -3.8% | -1.15 | 685 |
-| Parabolic_SAR(af=0.02,max=0.2) | FLAT | $95,984 | -4.0% | -2.10 | 859 |
+| Parabolic_SAR(af=0.02,max=0.2) | FLAT | $95,984 | -4.0% | -2.09 | 859 |
 | Donchian_Breakout(20) | FLAT | $95,984 | -4.0% | -1.78 | 379 |
-| Bollinger_Reversion(20,2sd) | FLAT | $95,662 | -4.3% | -1.48 | 1660 |
+| Bollinger_Reversion(20,2sd) | FLAT | $95,662 | -4.3% | -1.47 | 1660 |
 | CCI_Reversion(20,100) | FLAT | $95,427 | -4.6% | -1.67 | 3923 |
-| Engulfing_Reversal(0.3) | FLAT | $95,249 | -4.8% | -1.84 | 1171 |
+| Engulfing_Reversal(0.3) | FLAT | $95,249 | -4.8% | -1.83 | 1171 |
 | ZScore_Reversion(20,z=2.0) | FLAT | $95,234 | -4.8% | -1.12 | 3523 |
 | RSI_Reversion(14,30/70) | FLAT | $95,214 | -4.8% | -2.81 | 1594 |
-| MACD_Momentum(12/26/9) | FLAT | $95,194 | -4.8% | -1.93 | 1389 |
-| TPO_Reversion(60,p=5) | FLAT | $95,112 | -4.9% | -1.73 | 3487 |
+| MACD_Momentum(12/26/9) | FLAT | $95,194 | -4.8% | -1.92 | 1389 |
+| TPO_Reversion(60,p=5) | FLAT | $95,112 | -4.9% | -1.72 | 3487 |
