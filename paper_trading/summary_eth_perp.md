@@ -1,10 +1,10 @@
-# ETH/USDT Paper Trading (1D) — updated 2026-12-21T21:57:05.138436+00:00
+# ETH/USDT Paper Trading (1D) — updated 2026-12-22T00:57:04.300875+00:00
 
-Latest bar: 2026-12-21 00:00:00 · 2,282 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-22 00:00:00 · 2,283 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $428,600 | +328.6% | — | 1 |
+| *Buy & Hold (benchmark)* | — | $431,342 | +331.3% | — | 1 |
 | Inside_Bar_Breakout(0.6) | FLAT | $134,050 | +34.0% | 0.32 | 1 |
 | ZScore_Reversion(20,z=2.0) | FLAT | $123,144 | +23.1% | 0.45 | 2 |
 | Bollinger_Reversion(20,2sd) | FLAT | $105,541 | +5.5% | 0.17 | 1 |
@@ -19,7 +19,7 @@ Latest bar: 2026-12-21 00:00:00 · 2,282 bars of history · $100,000 starting ca
 | MACD_Momentum(12/26/9) | FLAT | $91,697 | -8.3% | -0.31 | 1 |
 | CCI_Reversion(20,100) | FLAT | $89,316 | -10.7% | -0.33 | 1 |
 | VWAP_Reversion(20,2%) | FLAT | $89,316 | -10.7% | -0.33 | 1 |
-| RSI_Reversion(14,30/70) | FLAT | $87,150 | -12.8% | -0.08 | 2 |
+| RSI_Reversion(14,30/70) | FLAT | $87,150 | -12.8% | -0.07 | 2 |
 | ATR_Vol_Breakout(14,k=1.5) | FLAT | $85,442 | -14.6% | -0.33 | 1 |
 | VolProfile_Reversion(30) | FLAT | $74,935 | -25.1% | -0.27 | 2 |
 | Parabolic_SAR(af=0.02,max=0.2) | FLAT | $72,939 | -27.1% | -0.33 | 1 |
