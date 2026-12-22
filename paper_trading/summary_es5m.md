@@ -1,22 +1,22 @@
-# MES Paper Trading (5min) — updated 2026-12-22T14:48:38.127825+00:00
+# MES Paper Trading (5min) — updated 2026-12-22T16:42:28.869733+00:00
 
-Latest bar: 2026-12-22 14:35:00 · 39,132 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-22 16:30:00 · 39,155 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $97,126 | -2.9% | — | 1 |
-| Keltner_Breakout(20,m=2.0) | SHORT | $105,413 | +5.4% | 0.91 | 594 |
-| Opening_Range_Breakout(6) | FLAT | $105,157 | +5.2% | 0.96 | 289 |
-| Donchian_Breakout(20) | SHORT | $104,989 | +5.0% | 0.84 | 920 |
+| *Buy & Hold (benchmark)* | — | $96,909 | -3.1% | — | 1 |
+| Keltner_Breakout(20,m=2.0) | SHORT | $105,496 | +5.5% | 0.92 | 594 |
+| Opening_Range_Breakout(6) | SHORT | $105,162 | +5.2% | 0.96 | 290 |
+| Donchian_Breakout(20) | SHORT | $105,071 | +5.1% | 0.85 | 920 |
 | ORB_ATR_Target(6,1.5xATR) | FLAT | $102,750 | +2.7% | 0.85 | 657 |
-| Inside_Bar_Breakout(0.6) | SHORT | $100,678 | +0.7% | 0.13 | 288 |
+| Inside_Bar_Breakout(0.6) | SHORT | $100,760 | +0.8% | 0.14 | 288 |
 | VWAP_Reversion(20,2%) | FLAT | $100,000 | +0.0% | — | 0 |
-| ZScore_Reversion(20,z=2.0) | FLAT | $99,125 | -0.9% | -0.21 | 1530 |
-| Bollinger_Reversion(20,2sd) | FLAT | $98,983 | -1.0% | -0.22 | 1358 |
+| ZScore_Reversion(20,z=2.0) | FLAT | $99,217 | -0.8% | -0.18 | 1531 |
+| Bollinger_Reversion(20,2sd) | FLAT | $99,074 | -0.9% | -0.20 | 1359 |
 | RSI_Reversion(14,30/70) | FLAT | $98,819 | -1.2% | -0.50 | 1055 |
 | Stochastic_Reversion(14,20/80) | FLAT | $98,511 | -1.5% | -0.37 | 1469 |
-| TPO_Reversion(60,p=5) | LONG | $97,430 | -2.6% | -0.61 | 2984 |
-| Supertrend(10,m=3.0) | FLAT | $97,157 | -2.8% | -1.01 | 207 |
+| TPO_Reversion(60,p=5) | LONG | $97,454 | -2.5% | -0.61 | 2987 |
+| Supertrend(10,m=3.0) | FLAT | $97,157 | -2.8% | -1.00 | 207 |
 | MA_Crossover(10/50) | FLAT | $97,141 | -2.9% | -0.92 | 312 |
 | MACD_Momentum(12/26/9) | FLAT | $96,811 | -3.2% | -1.08 | 739 |
 | Parabolic_SAR(af=0.02,max=0.2) | FLAT | $96,662 | -3.3% | -1.16 | 763 |

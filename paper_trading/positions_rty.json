@@ -2,7 +2,7 @@
   "symbol": "M2K",
   "freq": "1D",
   "leverage": 1.0,
-  "updated_at_utc": "2026-12-22T14:49:05.416092+00:00",
+  "updated_at_utc": "2026-12-22T16:42:59.834338+00:00",
   "latest_bar": "2026-12-22 00:00:00",
   "bar_count": 2402,
   "buy_and_hold_equity_curve": [
@@ -1004,7 +1004,7 @@
     ],
     [
       "2026-12-22 00:00:00",
-      191985.53
+      191289.84
     ]
   ],
   "strategies": {
@@ -4041,7 +4041,7 @@
     "Parabolic_SAR(af=0.02,max=0.2)": {
       "position": 1,
       "position_label": "LONG",
-      "equity": 106696.49,
+      "equity": 106647.49,
       "max_drawdown": -0.0444,
       "open_trade": {
         "direction": 1,
@@ -5049,7 +5049,7 @@
         ],
         [
           "2026-12-22 00:00:00",
-          106696.49
+          106647.49
         ]
       ]
     },
@@ -12126,7 +12126,7 @@
     "Keltner_Breakout(20,m=2.0)": {
       "position": -1,
       "position_label": "SHORT",
-      "equity": 103670.4,
+      "equity": 103719.4,
       "max_drawdown": -0.0428,
       "open_trade": {
         "direction": -1,
@@ -13134,7 +13134,7 @@
         ],
         [
           "2026-12-22 00:00:00",
-          103670.4
+          103719.4
         ]
       ]
     },
