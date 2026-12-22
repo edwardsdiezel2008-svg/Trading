@@ -1,6 +1,6 @@
-# MES Paper Trading (5min) — updated 2026-12-22T07:39:43.714208+00:00
+# MES Paper Trading (5min) — updated 2026-12-22T08:47:58.724678+00:00
 
-Latest bar: 2026-12-22 07:25:00 · 39,046 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-22 08:35:00 · 39,060 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
@@ -11,11 +11,11 @@ Latest bar: 2026-12-22 07:25:00 · 39,046 bars of history · $100,000 starting c
 | ORB_ATR_Target(6,1.5xATR) | FLAT | $102,533 | +2.5% | 0.79 | 651 |
 | VWAP_Reversion(20,2%) | FLAT | $100,000 | +0.0% | — | 0 |
 | Inside_Bar_Breakout(0.6) | SHORT | $99,989 | -0.0% | 0.01 | 280 |
-| Bollinger_Reversion(20,2sd) | LONG | $99,634 | -0.4% | -0.07 | 1364 |
-| ZScore_Reversion(20,z=2.0) | LONG | $99,292 | -0.7% | -0.16 | 1532 |
+| Bollinger_Reversion(20,2sd) | FLAT | $99,657 | -0.3% | -0.07 | 1364 |
+| ZScore_Reversion(20,z=2.0) | FLAT | $99,315 | -0.7% | -0.16 | 1532 |
 | RSI_Reversion(14,30/70) | FLAT | $98,636 | -1.4% | -0.57 | 1055 |
 | Stochastic_Reversion(14,20/80) | FLAT | $97,748 | -2.3% | -0.57 | 1461 |
-| TPO_Reversion(60,p=5) | LONG | $97,325 | -2.7% | -0.64 | 2972 |
+| TPO_Reversion(60,p=5) | FLAT | $97,348 | -2.7% | -0.64 | 2974 |
 | Supertrend(10,m=3.0) | FLAT | $97,157 | -2.8% | -1.01 | 207 |
 | MA_Crossover(10/50) | FLAT | $97,141 | -2.9% | -0.93 | 312 |
 | MACD_Momentum(12/26/9) | FLAT | $96,811 | -3.2% | -1.08 | 739 |
