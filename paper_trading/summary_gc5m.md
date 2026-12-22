@@ -1,15 +1,15 @@
-# MGC Paper Trading (5min) — updated 2026-12-22T00:57:46.086305+00:00
+# MGC Paper Trading (5min) — updated 2026-12-22T01:23:17.393270+00:00
 
-Latest bar: 2026-12-22 00:45:00 · 39,078 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-22 01:10:00 · 39,083 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $79,588 | -20.4% | — | 1 |
+| *Buy & Hold (benchmark)* | — | $79,376 | -20.6% | — | 1 |
 | ORB_ATR_Target(6,1.5xATR) | FLAT | $107,718 | +7.7% | 1.23 | 861 |
-| Supertrend(10,m=3.0) | SHORT | $107,460 | +7.5% | 0.72 | 999 |
-| ATR_Vol_Breakout(14,k=1.5) | LONG | $106,561 | +6.6% | 0.65 | 644 |
+| Supertrend(10,m=3.0) | SHORT | $107,557 | +7.6% | 0.73 | 999 |
+| ATR_Vol_Breakout(14,k=1.5) | SHORT | $106,416 | +6.4% | 0.63 | 645 |
 | MA_Crossover(10/50) | FLAT | $105,091 | +5.1% | 0.61 | 724 |
-| RSI_Reversion(14,30/70) | FLAT | $102,997 | +3.0% | 0.72 | 1111 |
+| RSI_Reversion(14,30/70) | FLAT | $103,035 | +3.0% | 0.73 | 1112 |
 | Opening_Range_Breakout(6) | FLAT | $102,488 | +2.5% | 0.48 | 83 |
 | MACD_Momentum(12/26/9) | FLAT | $102,240 | +2.2% | 0.28 | 2202 |
 | Keltner_Breakout(20,m=2.0) | FLAT | $102,142 | +2.1% | 0.27 | 415 |

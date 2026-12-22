@@ -1,21 +1,21 @@
-# MCL Paper Trading (5min) — updated 2026-12-22T00:58:06.660871+00:00
+# MCL Paper Trading (5min) — updated 2026-12-22T01:24:01.329734+00:00
 
-Latest bar: 2026-12-22 00:45:00 · 39,079 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-22 01:10:00 · 39,084 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $91,296 | -8.7% | — | 1 |
-| Donchian_Breakout(20) | LONG | $103,422 | +3.4% | 0.78 | 885 |
-| MA_Crossover(10/50) | LONG | $101,234 | +1.2% | 0.29 | 1024 |
-| Keltner_Breakout(20,m=2.0) | LONG | $100,792 | +0.8% | 0.19 | 574 |
-| Supertrend(10,m=3.0) | LONG | $100,596 | +0.6% | 0.15 | 1003 |
-| ORB_ATR_Target(6,1.5xATR) | LONG | $100,198 | +0.2% | 0.08 | 834 |
+| *Buy & Hold (benchmark)* | — | $91,195 | -8.8% | — | 1 |
+| Donchian_Breakout(20) | SHORT | $103,393 | +3.4% | 0.77 | 886 |
+| MA_Crossover(10/50) | LONG | $101,225 | +1.2% | 0.28 | 1024 |
+| Keltner_Breakout(20,m=2.0) | SHORT | $100,763 | +0.8% | 0.18 | 575 |
+| Supertrend(10,m=3.0) | SHORT | $100,568 | +0.6% | 0.14 | 1004 |
+| ORB_ATR_Target(6,1.5xATR) | FLAT | $100,180 | +0.2% | 0.07 | 834 |
 | VWAP_Reversion(20,2%) | FLAT | $100,179 | +0.2% | 0.29 | 22 |
-| ATR_Vol_Breakout(14,k=1.5) | LONG | $100,081 | +0.1% | 0.03 | 764 |
+| ATR_Vol_Breakout(14,k=1.5) | SHORT | $100,052 | +0.1% | 0.02 | 765 |
 | RSI_Reversion(14,30/70) | FLAT | $99,759 | -0.2% | -0.12 | 1159 |
-| ZScore_Reversion(20,z=2.0) | FLAT | $99,255 | -0.7% | -0.22 | 1542 |
-| Bollinger_Reversion(20,2sd) | FLAT | $98,464 | -1.5% | -0.45 | 1367 |
-| Opening_Range_Breakout(6) | LONG | $97,978 | -2.0% | -0.46 | 381 |
+| ZScore_Reversion(20,z=2.0) | LONG | $99,263 | -0.7% | -0.22 | 1543 |
+| Bollinger_Reversion(20,2sd) | LONG | $98,472 | -1.5% | -0.45 | 1368 |
+| Opening_Range_Breakout(6) | LONG | $97,969 | -2.0% | -0.46 | 381 |
 | Stochastic_Reversion(14,20/80) | FLAT | $96,963 | -3.0% | -1.00 | 1379 |
 | CCI_Reversion(20,100) | FLAT | $95,618 | -4.4% | -1.57 | 2719 |
 | VolProfile_Reversion(30) | FLAT | $95,432 | -4.6% | -1.63 | 3993 |
