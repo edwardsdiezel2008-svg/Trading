@@ -1,10 +1,10 @@
-# SOL/USDT Paper Trading (1D) — updated 2026-12-22T21:55:57.111313+00:00
+# SOL/USDT Paper Trading (1D) — updated 2026-12-23T00:57:00.994005+00:00
 
-Latest bar: 2026-12-22 00:00:00 · 2,073 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-23 00:00:00 · 2,074 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $189,308 | +89.3% | — | 1 |
+| *Buy & Hold (benchmark)* | — | $183,344 | +83.3% | — | 1 |
 | ZScore_Reversion(20,z=2.0) | FLAT | $135,384 | +35.4% | 0.29 | 3 |
 | Parabolic_SAR(af=0.02,max=0.2) | FLAT | $129,158 | +29.2% | 0.39 | 1 |
 | TPO_Reversion(60,p=5) | FLAT | $128,208 | +28.2% | 0.43 | 6 |
@@ -17,7 +17,7 @@ Latest bar: 2026-12-22 00:00:00 · 2,073 bars of history · $100,000 starting ca
 | Inside_Bar_Breakout(0.6) | FLAT | $93,323 | -6.7% | -0.35 | 1 |
 | Engulfing_Reversal(0.3) | FLAT | $91,689 | -8.3% | -0.49 | 1 |
 | MA_Crossover(10/50) | FLAT | $91,572 | -8.4% | -0.35 | 1 |
-| Supertrend(10,m=3.0) | FLAT | $83,078 | -16.9% | -0.39 | 1 |
+| Supertrend(10,m=3.0) | FLAT | $83,078 | -16.9% | -0.38 | 1 |
 | CCI_Reversion(20,100) | FLAT | $80,979 | -19.0% | -0.32 | 2 |
 | VolProfile_Reversion(30) | FLAT | $80,114 | -19.9% | -0.35 | 1 |
 | MACD_Momentum(12/26/9) | FLAT | $78,157 | -21.8% | -0.39 | 1 |
