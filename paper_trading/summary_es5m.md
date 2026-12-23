@@ -1,21 +1,21 @@
-# MES Paper Trading (5min) — updated 2026-12-23T05:18:59.252083+00:00
+# MES Paper Trading (5min) — updated 2026-12-23T08:27:08.392282+00:00
 
-Latest bar: 2026-12-23 02:55:00 · 39,268 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-23 08:15:00 · 39,331 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $96,952 | -3.0% | — | 1 |
-| Keltner_Breakout(20,m=2.0) | SHORT | $105,330 | +5.3% | 0.89 | 594 |
-| Donchian_Breakout(20) | SHORT | $104,944 | +4.9% | 0.83 | 924 |
-| Opening_Range_Breakout(6) | SHORT | $104,671 | +4.7% | 0.87 | 292 |
-| ORB_ATR_Target(6,1.5xATR) | FLAT | $102,563 | +2.6% | 0.79 | 654 |
-| Inside_Bar_Breakout(0.6) | LONG | $100,133 | +0.1% | 0.04 | 281 |
+| *Buy & Hold (benchmark)* | — | $97,265 | -2.7% | — | 1 |
+| Keltner_Breakout(20,m=2.0) | LONG | $105,306 | +5.3% | 0.89 | 595 |
+| Donchian_Breakout(20) | LONG | $105,004 | +5.0% | 0.84 | 925 |
+| Opening_Range_Breakout(6) | LONG | $104,493 | +4.5% | 0.83 | 293 |
+| ORB_ATR_Target(6,1.5xATR) | FLAT | $102,529 | +2.5% | 0.78 | 655 |
+| Inside_Bar_Breakout(0.6) | LONG | $100,252 | +0.3% | 0.06 | 281 |
 | VWAP_Reversion(20,2%) | FLAT | $100,000 | +0.0% | — | 0 |
-| Bollinger_Reversion(20,2sd) | LONG | $99,644 | -0.4% | -0.07 | 1370 |
-| ZScore_Reversion(20,z=2.0) | LONG | $99,278 | -0.7% | -0.17 | 1538 |
-| RSI_Reversion(14,30/70) | FLAT | $98,569 | -1.4% | -0.60 | 1063 |
-| Stochastic_Reversion(14,20/80) | LONG | $97,836 | -2.2% | -0.55 | 1470 |
-| TPO_Reversion(60,p=5) | LONG | $97,293 | -2.7% | -0.65 | 2998 |
+| Bollinger_Reversion(20,2sd) | SHORT | $99,573 | -0.4% | -0.09 | 1371 |
+| ZScore_Reversion(20,z=2.0) | SHORT | $99,199 | -0.8% | -0.19 | 1540 |
+| RSI_Reversion(14,30/70) | FLAT | $98,528 | -1.5% | -0.62 | 1064 |
+| Stochastic_Reversion(14,20/80) | SHORT | $97,809 | -2.2% | -0.55 | 1473 |
+| TPO_Reversion(60,p=5) | SHORT | $97,222 | -2.8% | -0.66 | 2999 |
 | Supertrend(10,m=3.0) | FLAT | $97,157 | -2.8% | -1.00 | 207 |
 | MA_Crossover(10/50) | FLAT | $97,141 | -2.9% | -0.92 | 312 |
 | MACD_Momentum(12/26/9) | FLAT | $96,811 | -3.2% | -1.08 | 739 |
