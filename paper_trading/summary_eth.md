@@ -1,10 +1,10 @@
-# ETH/USDT Paper Trading (1D) — updated 2026-12-24T18:41:57.104057+00:00
+# ETH/USDT Paper Trading (1D) — updated 2026-12-24T21:43:44.225813+00:00
 
 Latest bar: 2026-12-24 00:00:00 · 2,285 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $448,373 | +348.4% | — | 1 |
+| *Buy & Hold (benchmark)* | — | $448,568 | +348.6% | — | 1 |
 | Inside_Bar_Breakout(0.6) | FLAT | $111,350 | +11.3% | 0.28 | 1 |
 | ZScore_Reversion(20,z=2.0) | FLAT | $109,246 | +9.2% | 0.32 | 3 |
 | MACD_Momentum(12/26/9) | FLAT | $103,610 | +3.6% | 0.14 | 1 |

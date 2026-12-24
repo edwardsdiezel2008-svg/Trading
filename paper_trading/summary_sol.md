@@ -1,4 +1,4 @@
-# SOL/USDT Paper Trading (1D) — updated 2026-12-24T18:41:58.873884+00:00
+# SOL/USDT Paper Trading (1D) — updated 2026-12-24T21:43:45.532335+00:00
 
 Latest bar: 2026-12-24 00:00:00 · 2,075 bars of history · $100,000 starting capital per strategy
 
