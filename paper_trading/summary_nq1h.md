@@ -1,4 +1,4 @@
-# MNQ Paper Trading (1h) — updated 2026-12-25T02:30:49.227799+00:00
+# MNQ Paper Trading (1h) — updated 2026-12-25T05:31:30.386642+00:00
 
 Latest bar: 2026-12-24 17:30:00 · 15,905 bars of history · $100,000 starting capital per strategy
 

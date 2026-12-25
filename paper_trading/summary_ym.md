@@ -1,4 +1,4 @@
-# MYM Paper Trading (1D) — updated 2026-12-25T02:29:20.553140+00:00
+# MYM Paper Trading (1D) — updated 2026-12-25T05:28:53.654232+00:00
 
 Latest bar: 2026-12-24 00:00:00 · 2,631 bars of history · $100,000 starting capital per strategy
 

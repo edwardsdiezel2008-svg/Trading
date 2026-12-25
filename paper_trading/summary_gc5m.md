@@ -1,4 +1,4 @@
-# MGC Paper Trading (5min) — updated 2026-12-25T02:29:43.514554+00:00
+# MGC Paper Trading (5min) — updated 2026-12-25T05:29:34.266528+00:00
 
 Latest bar: 2026-12-24 17:55:00 · 39,722 bars of history · $100,000 starting capital per strategy
 
