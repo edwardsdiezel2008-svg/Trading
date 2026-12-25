@@ -1,16 +1,16 @@
-# BTC/USDT Paper Trading (15min) — updated 2026-12-25T19:57:48.749037+00:00
+# BTC/USDT Paper Trading (15min) — updated 2026-12-25T22:57:11.384599+00:00
 
-Latest bar: 2026-12-25 19:45:00 · 13,567 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-25 22:45:00 · 13,579 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $76,615 | -23.4% | — | 1 |
+| *Buy & Hold (benchmark)* | — | $77,296 | -22.7% | — | 1 |
 | Inside_Bar_Breakout(0.6) | FLAT | $105,366 | +5.4% | 0.43 | 2 |
 | MA_Crossover(10/50) | FLAT | $101,794 | +1.8% | 0.18 | 6 |
 | VolProfile_Reversion(30) | FLAT | $97,345 | -2.7% | -0.32 | 3 |
 | Bollinger_Reversion(20,2sd) | FLAT | $96,931 | -3.1% | -0.39 | 2 |
 | Supertrend(10,m=3.0) | FLAT | $96,693 | -3.3% | -0.53 | 2 |
-| Engulfing_Reversal(0.3) | FLAT | $96,628 | -3.4% | -0.38 | 3 |
+| Engulfing_Reversal(0.3) | FLAT | $96,628 | -3.4% | -0.37 | 3 |
 | Opening_Range_Breakout(6) | FLAT | $96,319 | -3.7% | -0.58 | 2 |
 | RSI_Reversion(14,30/70) | FLAT | $95,416 | -4.6% | -0.90 | 1 |
 | Stochastic_Reversion(14,20/80) | FLAT | $95,416 | -4.6% | -0.90 | 1 |
