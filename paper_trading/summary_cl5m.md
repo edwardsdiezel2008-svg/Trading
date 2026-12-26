@@ -1,4 +1,4 @@
-# MCL Paper Trading (5min) — updated 2026-12-26T08:46:45.889228+00:00
+# MCL Paper Trading (5min) — updated 2026-12-26T11:49:18.291371+00:00
 
 Latest bar: 2026-12-24 17:55:00 · 39,723 bars of history · $100,000 starting capital per strategy
 
