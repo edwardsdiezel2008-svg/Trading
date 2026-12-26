@@ -1,4 +1,4 @@
-# M2K Paper Trading (1D) — updated 2026-12-26T11:48:37.150948+00:00
+# M2K Paper Trading (1D) — updated 2026-12-26T12:55:33.998590+00:00
 
 Latest bar: 2026-12-24 00:00:00 · 2,404 bars of history · $100,000 starting capital per strategy
 
