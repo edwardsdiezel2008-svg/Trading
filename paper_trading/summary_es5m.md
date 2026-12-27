@@ -1,4 +1,4 @@
-# MES Paper Trading (5min) — updated 2026-12-27T04:29:30.468650+00:00
+# MES Paper Trading (5min) — updated 2026-12-27T07:31:42.031987+00:00
 
 Latest bar: 2026-12-24 17:55:00 · 39,609 bars of history · $100,000 starting capital per strategy
 
@@ -23,4 +23,4 @@ Latest bar: 2026-12-24 17:55:00 · 39,609 bars of history · $100,000 starting c
 | ATR_Vol_Breakout(14,k=1.5) | FLAT | $96,492 | -3.5% | -1.24 | 151 |
 | CCI_Reversion(20,100) | FLAT | $95,422 | -4.6% | -1.50 | 3010 |
 | Engulfing_Reversal(0.3) | FLAT | $95,033 | -5.0% | -1.75 | 781 |
-| VolProfile_Reversion(30) | FLAT | $95,020 | -5.0% | -1.29 | 4076 |
+| VolProfile_Reversion(30) | FLAT | $94,910 | -5.1% | -1.32 | 4076 |

@@ -1,4 +1,4 @@
-# MNQ Paper Trading (15min) — updated 2026-12-27T04:31:27.277116+00:00
+# MNQ Paper Trading (15min) — updated 2026-12-27T07:34:12.950436+00:00
 
 Latest bar: 2026-12-24 17:45:00 · 13,243 bars of history · $100,000 starting capital per strategy
 
@@ -19,7 +19,7 @@ Latest bar: 2026-12-24 17:45:00 · 13,243 bars of history · $100,000 starting c
 | Supertrend(10,m=3.0) | FLAT | $97,532 | -2.5% | -0.39 | 47 |
 | ATR_Vol_Breakout(14,k=1.5) | FLAT | $97,530 | -2.5% | -0.32 | 57 |
 | TPO_Reversion(60,p=5) | FLAT | $97,398 | -2.6% | -0.33 | 626 |
-| VolProfile_Reversion(30) | FLAT | $96,018 | -4.0% | -0.49 | 1085 |
+| VolProfile_Reversion(30) | FLAT | $96,004 | -4.0% | -0.49 | 1085 |
 | CCI_Reversion(20,100) | FLAT | $95,607 | -4.4% | -1.70 | 52 |
 | ZScore_Reversion(20,z=2.0) | FLAT | $95,560 | -4.4% | -1.13 | 50 |
 | RSI_Reversion(14,30/70) | FLAT | $95,505 | -4.5% | -0.98 | 264 |
