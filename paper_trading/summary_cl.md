@@ -1,10 +1,10 @@
-# MCL Paper Trading (1D) — updated 2026-12-27T20:39:46.774898+00:00
+# MCL Paper Trading (1D) — updated 2026-12-27T23:42:03.506746+00:00
 
-Latest bar: 2026-12-24 00:00:00 · 2,630 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-27 00:00:00 · 2,631 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $193,311 | +93.3% | — | 1 |
+| *Buy & Hold (benchmark)* | — | $192,951 | +93.0% | — | 1 |
 | ZScore_Reversion(20,z=2.0) | FLAT | $106,558 | +6.6% | 0.30 | 99 |
 | Parabolic_SAR(af=0.02,max=0.2) | FLAT | $106,325 | +6.3% | 0.26 | 89 |
 | RSI_Reversion(14,30/70) | FLAT | $105,182 | +5.2% | 0.33 | 68 |
@@ -21,6 +21,6 @@ Latest bar: 2026-12-24 00:00:00 · 2,630 bars of history · $100,000 starting ca
 | MACD_Momentum(12/26/9) | FLAT | $97,601 | -2.4% | -0.11 | 74 |
 | VWAP_Reversion(20,2%) | FLAT | $95,497 | -4.5% | -0.43 | 58 |
 | CCI_Reversion(20,100) | FLAT | $95,100 | -4.9% | -0.60 | 83 |
-| VolProfile_Reversion(30) | FLAT | $93,666 | -6.3% | -0.33 | 87 |
+| VolProfile_Reversion(30) | FLAT | $93,666 | -6.3% | -0.32 | 87 |
 | Stochastic_Reversion(14,20/80) | FLAT | $91,895 | -8.1% | -0.41 | 39 |
 | TPO_Reversion(60,p=5) | FLAT | $90,816 | -9.2% | -0.47 | 59 |
