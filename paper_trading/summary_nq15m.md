@@ -1,10 +1,10 @@
-# MNQ Paper Trading (15min) — updated 2026-12-28T06:55:11.527152+00:00
+# MNQ Paper Trading (15min) — updated 2026-12-28T08:04:51.626482+00:00
 
-Latest bar: 2026-12-28 06:30:00 · 13,273 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-28 07:45:00 · 13,278 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $91,802 | -8.2% | — | 1 |
+| *Buy & Hold (benchmark)* | — | $91,255 | -8.7% | — | 1 |
 | Bollinger_Reversion(20,2sd) | FLAT | $104,899 | +4.9% | 0.63 | 304 |
 | Engulfing_Reversal(0.3) | FLAT | $102,241 | +2.2% | 0.25 | 456 |
 | Parabolic_SAR(af=0.02,max=0.2) | FLAT | $100,860 | +0.9% | 0.17 | 151 |

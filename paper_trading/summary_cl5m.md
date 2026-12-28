@@ -1,21 +1,21 @@
-# MCL Paper Trading (5min) — updated 2026-12-28T06:54:41.400112+00:00
+# MCL Paper Trading (5min) — updated 2026-12-28T08:03:47.279163+00:00
 
-Latest bar: 2026-12-28 06:40:00 · 39,813 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-28 07:50:00 · 39,827 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $90,481 | -9.5% | — | 1 |
-| Donchian_Breakout(20) | LONG | $103,476 | +3.5% | 0.78 | 901 |
-| MA_Crossover(10/50) | LONG | $101,524 | +1.5% | 0.35 | 1036 |
-| Keltner_Breakout(20,m=2.0) | LONG | $100,712 | +0.7% | 0.17 | 590 |
-| Supertrend(10,m=3.0) | LONG | $100,576 | +0.6% | 0.14 | 1029 |
-| ATR_Vol_Breakout(14,k=1.5) | LONG | $100,527 | +0.5% | 0.13 | 776 |
+| *Buy & Hold (benchmark)* | — | $91,284 | -8.7% | — | 1 |
+| Donchian_Breakout(20) | LONG | $103,391 | +3.4% | 0.76 | 903 |
+| MA_Crossover(10/50) | LONG | $101,596 | +1.6% | 0.36 | 1036 |
+| Keltner_Breakout(20,m=2.0) | LONG | $100,627 | +0.6% | 0.15 | 592 |
+| Supertrend(10,m=3.0) | LONG | $100,491 | +0.5% | 0.12 | 1031 |
+| ATR_Vol_Breakout(14,k=1.5) | LONG | $100,470 | +0.5% | 0.12 | 778 |
+| ORB_ATR_Target(6,1.5xATR) | FLAT | $100,225 | +0.2% | 0.09 | 851 |
 | VWAP_Reversion(20,2%) | FLAT | $100,185 | +0.2% | 0.30 | 22 |
-| ORB_ATR_Target(6,1.5xATR) | LONG | $100,180 | +0.2% | 0.07 | 849 |
 | RSI_Reversion(14,30/70) | FLAT | $99,474 | -0.5% | -0.26 | 1174 |
-| ZScore_Reversion(20,z=2.0) | FLAT | $99,267 | -0.7% | -0.21 | 1573 |
-| Bollinger_Reversion(20,2sd) | FLAT | $98,148 | -1.9% | -0.54 | 1388 |
-| Opening_Range_Breakout(6) | LONG | $97,942 | -2.1% | -0.46 | 393 |
+| ZScore_Reversion(20,z=2.0) | SHORT | $99,327 | -0.7% | -0.20 | 1576 |
+| Bollinger_Reversion(20,2sd) | SHORT | $98,169 | -1.8% | -0.53 | 1390 |
+| Opening_Range_Breakout(6) | LONG | $98,014 | -2.0% | -0.44 | 393 |
 | Stochastic_Reversion(14,20/80) | FLAT | $96,881 | -3.1% | -1.01 | 1409 |
 | CCI_Reversion(20,100) | FLAT | $95,613 | -4.4% | -1.56 | 2713 |
 | VolProfile_Reversion(30) | FLAT | $95,428 | -4.6% | -1.62 | 3991 |
