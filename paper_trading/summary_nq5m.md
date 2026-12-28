@@ -1,11 +1,11 @@
-# MNQ Paper Trading (5min) — updated 2026-12-28T17:36:27.075191+00:00
+# MNQ Paper Trading (5min) — updated 2026-12-28T18:57:40.599059+00:00
 
-Latest bar: 2026-12-28 17:25:00 · 39,829 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-28 18:45:00 · 39,845 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $92,309 | -7.7% | — | 1 |
-| ORB_ATR_Target(6,1.5xATR) | LONG | $105,517 | +5.5% | 0.73 | 666 |
+| *Buy & Hold (benchmark)* | — | $92,536 | -7.5% | — | 1 |
+| ORB_ATR_Target(6,1.5xATR) | LONG | $105,574 | +5.6% | 0.73 | 667 |
 | Keltner_Breakout(20,m=2.0) | FLAT | $101,115 | +1.1% | 0.17 | 117 |
 | VWAP_Reversion(20,2%) | FLAT | $100,857 | +0.9% | 0.69 | 2 |
 | MA_Crossover(10/50) | FLAT | $100,132 | +0.1% | 0.04 | 132 |
@@ -15,12 +15,12 @@ Latest bar: 2026-12-28 17:25:00 · 39,829 bars of history · $100,000 starting c
 | Opening_Range_Breakout(6) | FLAT | $98,606 | -1.4% | -0.20 | 59 |
 | Donchian_Breakout(20) | FLAT | $98,430 | -1.6% | -0.26 | 105 |
 | Supertrend(10,m=3.0) | FLAT | $98,334 | -1.7% | -0.20 | 222 |
-| RSI_Reversion(14,30/70) | FLAT | $98,258 | -1.7% | -0.29 | 1117 |
+| RSI_Reversion(14,30/70) | SHORT | $98,263 | -1.7% | -0.29 | 1118 |
 | Stochastic_Reversion(14,20/80) | FLAT | $97,670 | -2.3% | -0.27 | 1224 |
 | Inside_Bar_Breakout(0.6) | FLAT | $97,516 | -2.5% | -0.27 | 85 |
-| ZScore_Reversion(20,z=2.0) | FLAT | $97,392 | -2.6% | -0.23 | 1493 |
+| ZScore_Reversion(20,z=2.0) | SHORT | $97,302 | -2.7% | -0.24 | 1494 |
 | MACD_Momentum(12/26/9) | FLAT | $97,036 | -3.0% | -0.55 | 301 |
-| TPO_Reversion(60,p=5) | FLAT | $96,659 | -3.3% | -0.47 | 1608 |
+| TPO_Reversion(60,p=5) | FLAT | $96,659 | -3.3% | -0.46 | 1608 |
 | CCI_Reversion(20,100) | FLAT | $95,580 | -4.4% | -0.72 | 1086 |
 | Bollinger_Reversion(20,2sd) | FLAT | $95,228 | -4.8% | -1.92 | 61 |
 | VolProfile_Reversion(30) | FLAT | $95,029 | -5.0% | -2.06 | 187 |
