@@ -1,17 +1,17 @@
-# MYM Paper Trading (5min) — updated 2026-12-28T03:55:00.488525+00:00
+# MYM Paper Trading (5min) — updated 2026-12-28T06:54:08.954322+00:00
 
-Latest bar: 2026-12-28 03:40:00 · 39,769 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-28 06:40:00 · 39,802 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $99,530 | -0.5% | — | 1 |
-| Opening_Range_Breakout(6) | SHORT | $101,597 | +1.6% | 0.48 | 278 |
-| MA_Crossover(10/50) | SHORT | $100,428 | +0.4% | 0.12 | 1033 |
-| ORB_ATR_Target(6,1.5xATR) | FLAT | $100,201 | +0.2% | 0.12 | 615 |
+| *Buy & Hold (benchmark)* | — | $99,544 | -0.5% | — | 1 |
+| Opening_Range_Breakout(6) | SHORT | $101,594 | +1.6% | 0.48 | 278 |
+| MA_Crossover(10/50) | LONG | $100,438 | +0.4% | 0.12 | 1034 |
+| ORB_ATR_Target(6,1.5xATR) | FLAT | $100,173 | +0.2% | 0.10 | 617 |
 | VWAP_Reversion(20,2%) | FLAT | $100,000 | +0.0% | — | 0 |
-| Donchian_Breakout(20) | SHORT | $99,603 | -0.4% | -0.09 | 938 |
-| Inside_Bar_Breakout(0.6) | LONG | $97,970 | -2.0% | -0.53 | 442 |
-| ATR_Vol_Breakout(14,k=1.5) | LONG | $97,470 | -2.5% | -0.65 | 861 |
+| Donchian_Breakout(20) | LONG | $99,604 | -0.4% | -0.09 | 939 |
+| Inside_Bar_Breakout(0.6) | LONG | $97,973 | -2.0% | -0.53 | 442 |
+| ATR_Vol_Breakout(14,k=1.5) | LONG | $97,474 | -2.5% | -0.65 | 861 |
 | Keltner_Breakout(20,m=2.0) | FLAT | $96,682 | -3.3% | -1.18 | 451 |
 | Supertrend(10,m=3.0) | FLAT | $95,730 | -4.3% | -1.76 | 545 |
 | RSI_Reversion(14,30/70) | FLAT | $95,548 | -4.5% | -2.89 | 1154 |
@@ -23,4 +23,4 @@ Latest bar: 2026-12-28 03:40:00 · 39,769 bars of history · $100,000 starting c
 | Bollinger_Reversion(20,2sd) | FLAT | $94,998 | -5.0% | -2.27 | 1024 |
 | VolProfile_Reversion(30) | FLAT | $94,998 | -5.0% | -3.31 | 1798 |
 | CCI_Reversion(20,100) | FLAT | $94,997 | -5.0% | -3.18 | 1795 |
-| Stochastic_Reversion(14,20/80) | FLAT | $94,966 | -5.0% | -2.56 | 1152 |
+| Stochastic_Reversion(14,20/80) | FLAT | $94,966 | -5.0% | -2.55 | 1152 |
