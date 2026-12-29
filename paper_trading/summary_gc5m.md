@@ -1,22 +1,22 @@
-# MGC Paper Trading (5min) — updated 2026-12-29T13:52:18.303145+00:00
+# MGC Paper Trading (5min) — updated 2026-12-29T16:52:12.020256+00:00
 
-Latest bar: 2026-12-29 13:40:00 · 40,175 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-29 16:40:00 · 40,211 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $78,914 | -21.1% | — | 1 |
-| ORB_ATR_Target(6,1.5xATR) | FLAT | $107,603 | +7.6% | 1.19 | 883 |
-| Supertrend(10,m=3.0) | LONG | $106,612 | +6.6% | 0.64 | 1032 |
-| ATR_Vol_Breakout(14,k=1.5) | LONG | $105,606 | +5.6% | 0.55 | 668 |
-| MA_Crossover(10/50) | FLAT | $105,052 | +5.1% | 0.59 | 725 |
-| RSI_Reversion(14,30/70) | FLAT | $102,735 | +2.7% | 0.65 | 1133 |
+| *Buy & Hold (benchmark)* | — | $78,237 | -21.8% | — | 1 |
+| ORB_ATR_Target(6,1.5xATR) | FLAT | $108,157 | +8.2% | 1.29 | 883 |
+| Supertrend(10,m=3.0) | SHORT | $106,225 | +6.2% | 0.60 | 1033 |
+| MA_Crossover(10/50) | FLAT | $105,093 | +5.1% | 0.60 | 725 |
+| ATR_Vol_Breakout(14,k=1.5) | SHORT | $104,804 | +4.8% | 0.47 | 671 |
+| RSI_Reversion(14,30/70) | FLAT | $102,703 | +2.7% | 0.64 | 1139 |
 | Opening_Range_Breakout(6) | FLAT | $102,488 | +2.5% | 0.47 | 83 |
-| MACD_Momentum(12/26/9) | FLAT | $102,211 | +2.2% | 0.27 | 2201 |
-| Keltner_Breakout(20,m=2.0) | FLAT | $102,124 | +2.1% | 0.26 | 414 |
+| MACD_Momentum(12/26/9) | FLAT | $102,200 | +2.2% | 0.27 | 2216 |
+| Keltner_Breakout(20,m=2.0) | FLAT | $102,128 | +2.1% | 0.26 | 414 |
 | VWAP_Reversion(20,2%) | FLAT | $100,000 | +0.0% | — | 0 |
 | Donchian_Breakout(20) | FLAT | $99,997 | -0.0% | 0.02 | 551 |
 | Inside_Bar_Breakout(0.6) | FLAT | $98,363 | -1.6% | -0.31 | 54 |
-| Parabolic_SAR(af=0.02,max=0.2) | FLAT | $98,042 | -2.0% | -0.30 | 1129 |
+| Parabolic_SAR(af=0.02,max=0.2) | FLAT | $98,042 | -2.0% | -0.29 | 1129 |
 | TPO_Reversion(60,p=5) | FLAT | $96,434 | -3.6% | -0.76 | 963 |
 | ZScore_Reversion(20,z=2.0) | FLAT | $96,365 | -3.6% | -0.76 | 604 |
 | VolProfile_Reversion(30) | FLAT | $96,347 | -3.7% | -0.68 | 2592 |
