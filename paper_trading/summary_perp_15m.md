@@ -1,10 +1,10 @@
-# BTC/USDT Paper Trading (15min) — updated 2026-12-28T21:53:46.249785+00:00
+# BTC/USDT Paper Trading (15min) — updated 2026-12-29T00:46:53.308032+00:00
 
-Latest bar: 2026-12-28 21:45:00 · 13,863 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-29 00:45:00 · 13,875 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $75,362 | -24.6% | — | 1 |
+| *Buy & Hold (benchmark)* | — | $75,926 | -24.1% | — | 1 |
 | Inside_Bar_Breakout(0.6) | FLAT | $105,366 | +5.4% | 0.42 | 2 |
 | MA_Crossover(10/50) | FLAT | $101,794 | +1.8% | 0.18 | 6 |
 | VolProfile_Reversion(30) | FLAT | $97,345 | -2.7% | -0.32 | 3 |
@@ -21,6 +21,6 @@ Latest bar: 2026-12-28 21:45:00 · 13,863 bars of history · $100,000 starting c
 | ATR_Vol_Breakout(14,k=1.5) | FLAT | $94,987 | -5.0% | -1.30 | 2 |
 | TPO_Reversion(60,p=5) | FLAT | $94,920 | -5.1% | -0.98 | 3 |
 | CCI_Reversion(20,100) | FLAT | $94,764 | -5.2% | -0.96 | 3 |
-| Donchian_Breakout(20) | FLAT | $94,675 | -5.3% | -1.05 | 2 |
+| Donchian_Breakout(20) | FLAT | $94,675 | -5.3% | -1.04 | 2 |
 | ORB_ATR_Target(6,1.5xATR) | FLAT | $94,653 | -5.3% | -0.90 | 2 |
 | VWAP_Reversion(20,2%) | FLAT | $89,888 | -10.1% | -0.82 | 3 |
