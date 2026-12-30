@@ -1,22 +1,22 @@
-# MES Paper Trading (5min) — updated 2026-12-30T13:51:58.109671+00:00
+# MES Paper Trading (5min) — updated 2026-12-30T16:02:29.221632+00:00
 
-Latest bar: 2026-12-30 13:40:00 · 40,336 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-30 15:50:00 · 40,362 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $98,245 | -1.8% | — | 1 |
-| Keltner_Breakout(20,m=2.0) | LONG | $105,259 | +5.3% | 0.87 | 611 |
-| Donchian_Breakout(20) | LONG | $104,855 | +4.9% | 0.80 | 947 |
-| Opening_Range_Breakout(6) | SHORT | $104,776 | +4.8% | 0.87 | 298 |
-| ORB_ATR_Target(6,1.5xATR) | FLAT | $102,406 | +2.4% | 0.73 | 673 |
+| *Buy & Hold (benchmark)* | — | $97,834 | -2.2% | — | 1 |
+| Keltner_Breakout(20,m=2.0) | SHORT | $105,348 | +5.3% | 0.88 | 612 |
+| Donchian_Breakout(20) | SHORT | $105,006 | +5.0% | 0.83 | 948 |
+| Opening_Range_Breakout(6) | SHORT | $104,898 | +4.9% | 0.89 | 299 |
+| ORB_ATR_Target(6,1.5xATR) | FLAT | $102,466 | +2.5% | 0.75 | 675 |
+| Inside_Bar_Breakout(0.6) | SHORT | $100,001 | +0.0% | 0.01 | 292 |
 | VWAP_Reversion(20,2%) | FLAT | $100,000 | +0.0% | — | 0 |
-| Inside_Bar_Breakout(0.6) | SHORT | $99,845 | -0.2% | -0.01 | 292 |
-| Bollinger_Reversion(20,2sd) | FLAT | $99,830 | -0.2% | -0.03 | 1407 |
-| ZScore_Reversion(20,z=2.0) | FLAT | $99,435 | -0.6% | -0.13 | 1582 |
-| RSI_Reversion(14,30/70) | FLAT | $98,464 | -1.5% | -0.63 | 1090 |
-| Stochastic_Reversion(14,20/80) | LONG | $97,508 | -2.5% | -0.62 | 1502 |
-| TPO_Reversion(60,p=5) | FLAT | $97,188 | -2.8% | -0.66 | 3077 |
+| Bollinger_Reversion(20,2sd) | LONG | $99,704 | -0.3% | -0.06 | 1408 |
+| ZScore_Reversion(20,z=2.0) | LONG | $99,309 | -0.7% | -0.16 | 1583 |
+| RSI_Reversion(14,30/70) | LONG | $98,458 | -1.5% | -0.64 | 1092 |
+| Stochastic_Reversion(14,20/80) | LONG | $97,502 | -2.5% | -0.62 | 1503 |
 | Supertrend(10,m=3.0) | FLAT | $97,157 | -2.8% | -0.99 | 207 |
+| TPO_Reversion(60,p=5) | LONG | $97,148 | -2.9% | -0.67 | 3080 |
 | MA_Crossover(10/50) | FLAT | $97,141 | -2.9% | -0.91 | 312 |
 | MACD_Momentum(12/26/9) | FLAT | $96,811 | -3.2% | -1.06 | 739 |
 | Parabolic_SAR(af=0.02,max=0.2) | FLAT | $96,662 | -3.3% | -1.14 | 763 |
