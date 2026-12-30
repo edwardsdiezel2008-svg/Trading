@@ -1,15 +1,15 @@
-# MGC Paper Trading (5min) — updated 2026-12-30T10:54:33.544240+00:00
+# MGC Paper Trading (5min) — updated 2026-12-30T13:52:42.858127+00:00
 
-Latest bar: 2026-12-30 10:40:00 · 40,415 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-30 13:40:00 · 40,451 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $77,983 | -22.0% | — | 1 |
+| *Buy & Hold (benchmark)* | — | $77,496 | -22.5% | — | 1 |
 | ORB_ATR_Target(6,1.5xATR) | FLAT | $108,156 | +8.2% | 1.28 | 883 |
-| Supertrend(10,m=3.0) | SHORT | $106,282 | +6.3% | 0.60 | 1037 |
+| Supertrend(10,m=3.0) | SHORT | $106,504 | +6.5% | 0.62 | 1037 |
+| ATR_Vol_Breakout(14,k=1.5) | LONG | $105,283 | +5.3% | 0.52 | 674 |
 | MA_Crossover(10/50) | FLAT | $105,091 | +5.1% | 0.60 | 725 |
-| ATR_Vol_Breakout(14,k=1.5) | SHORT | $105,091 | +5.1% | 0.50 | 673 |
-| RSI_Reversion(14,30/70) | FLAT | $102,710 | +2.7% | 0.64 | 1148 |
+| RSI_Reversion(14,30/70) | FLAT | $102,733 | +2.7% | 0.64 | 1154 |
 | Opening_Range_Breakout(6) | FLAT | $102,488 | +2.5% | 0.47 | 83 |
 | MACD_Momentum(12/26/9) | FLAT | $102,238 | +2.2% | 0.27 | 2203 |
 | Keltner_Breakout(20,m=2.0) | FLAT | $102,132 | +2.1% | 0.26 | 414 |
@@ -20,7 +20,7 @@ Latest bar: 2026-12-30 10:40:00 · 40,415 bars of history · $100,000 starting c
 | TPO_Reversion(60,p=5) | FLAT | $96,434 | -3.6% | -0.76 | 963 |
 | ZScore_Reversion(20,z=2.0) | FLAT | $96,365 | -3.6% | -0.75 | 604 |
 | VolProfile_Reversion(30) | FLAT | $96,347 | -3.7% | -0.68 | 2592 |
-| Engulfing_Reversal(0.3) | FLAT | $96,128 | -3.9% | -0.99 | 242 |
-| Stochastic_Reversion(14,20/80) | FLAT | $95,694 | -4.3% | -0.78 | 750 |
+| Engulfing_Reversal(0.3) | FLAT | $96,128 | -3.9% | -0.98 | 242 |
+| Stochastic_Reversion(14,20/80) | FLAT | $95,694 | -4.3% | -0.77 | 750 |
 | Bollinger_Reversion(20,2sd) | FLAT | $95,673 | -4.3% | -0.89 | 452 |
 | CCI_Reversion(20,100) | FLAT | $95,532 | -4.5% | -0.97 | 1259 |

@@ -2,7 +2,7 @@
   "symbol": "MYM",
   "freq": "1D",
   "leverage": 1.0,
-  "updated_at_utc": "2026-12-30T10:54:13.075051+00:00",
+  "updated_at_utc": "2026-12-30T13:52:01.724857+00:00",
   "latest_bar": "2026-12-30 00:00:00",
   "bar_count": 2635,
   "buy_and_hold_equity_curve": [
@@ -1004,7 +1004,7 @@
     ],
     [
       "2026-12-30 00:00:00",
-      275189.68
+      275536.53
     ]
   ],
   "strategies": {
@@ -8079,16 +8079,11 @@
       ]
     },
     "Stochastic_Reversion(14,20/80)": {
-      "position": -1,
-      "position_label": "SHORT",
-      "equity": 104183.5,
-      "max_drawdown": -0.0433,
-      "open_trade": {
-        "direction": -1,
-        "entry_price": 50789.0,
-        "entry_time": "2026-12-30 00:00:00",
-        "units": 1.0
-      },
+      "position": 0,
+      "position_label": "FLAT",
+      "equity": 78757.0,
+      "max_drawdown": -0.244,
+      "open_trade": null,
       "as_of": "2026-12-30 00:00:00",
       "equity_curve": [
         [
@@ -9089,7 +9084,7 @@
         ],
         [
           "2026-12-30 00:00:00",
-          104183.5
+          78757.0
         ]
       ]
     },
