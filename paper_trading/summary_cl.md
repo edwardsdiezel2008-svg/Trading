@@ -1,10 +1,10 @@
-# MCL Paper Trading (1D) — updated 2026-12-30T19:19:06.507540+00:00
+# MCL Paper Trading (1D) — updated 2026-12-30T22:03:15.378150+00:00
 
 Latest bar: 2026-12-30 00:00:00 · 2,634 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $183,721 | +83.7% | — | 1 |
+| *Buy & Hold (benchmark)* | — | $184,776 | +84.8% | — | 1 |
 | ZScore_Reversion(20,z=2.0) | FLAT | $106,558 | +6.6% | 0.30 | 99 |
 | Parabolic_SAR(af=0.02,max=0.2) | FLAT | $106,325 | +6.3% | 0.26 | 89 |
 | RSI_Reversion(14,30/70) | FLAT | $105,182 | +5.2% | 0.33 | 68 |
