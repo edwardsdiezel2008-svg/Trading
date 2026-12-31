@@ -1,18 +1,18 @@
-# MGC Paper Trading (5min) — updated 2026-12-31T18:41:37.254860+00:00
+# MGC Paper Trading (5min) — updated 2026-12-31T21:41:39.988960+00:00
 
-Latest bar: 2026-12-31 18:00:00 · 40,779 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-31 21:00:00 · 40,815 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $78,651 | -21.3% | — | 1 |
-| ORB_ATR_Target(6,1.5xATR) | SHORT | $107,692 | +7.7% | 1.19 | 896 |
-| Supertrend(10,m=3.0) | SHORT | $106,955 | +7.0% | 0.66 | 1049 |
-| ATR_Vol_Breakout(14,k=1.5) | LONG | $106,281 | +6.3% | 0.60 | 676 |
+| *Buy & Hold (benchmark)* | — | $78,519 | -21.5% | — | 1 |
+| ORB_ATR_Target(6,1.5xATR) | SHORT | $108,206 | +8.2% | 1.28 | 897 |
+| Supertrend(10,m=3.0) | LONG | $106,205 | +6.2% | 0.59 | 1050 |
+| ATR_Vol_Breakout(14,k=1.5) | SHORT | $105,774 | +5.8% | 0.56 | 679 |
 | MA_Crossover(10/50) | FLAT | $105,091 | +5.1% | 0.59 | 725 |
 | Opening_Range_Breakout(6) | FLAT | $102,488 | +2.5% | 0.47 | 83 |
-| RSI_Reversion(14,30/70) | FLAT | $102,430 | +2.4% | 0.57 | 1161 |
-| MACD_Momentum(12/26/9) | FLAT | $102,224 | +2.2% | 0.27 | 2203 |
-| Keltner_Breakout(20,m=2.0) | FLAT | $102,147 | +2.1% | 0.26 | 414 |
+| RSI_Reversion(14,30/70) | FLAT | $102,372 | +2.4% | 0.55 | 1165 |
+| MACD_Momentum(12/26/9) | FLAT | $102,238 | +2.2% | 0.27 | 2203 |
+| Keltner_Breakout(20,m=2.0) | FLAT | $102,132 | +2.1% | 0.26 | 414 |
 | VWAP_Reversion(20,2%) | FLAT | $100,000 | +0.0% | — | 0 |
 | Donchian_Breakout(20) | FLAT | $99,997 | -0.0% | 0.02 | 551 |
 | Inside_Bar_Breakout(0.6) | FLAT | $98,363 | -1.6% | -0.31 | 54 |
@@ -23,4 +23,4 @@ Latest bar: 2026-12-31 18:00:00 · 40,779 bars of history · $100,000 starting c
 | Engulfing_Reversal(0.3) | FLAT | $96,128 | -3.9% | -0.98 | 242 |
 | Stochastic_Reversion(14,20/80) | FLAT | $95,694 | -4.3% | -0.77 | 750 |
 | Bollinger_Reversion(20,2sd) | FLAT | $95,673 | -4.3% | -0.88 | 452 |
-| CCI_Reversion(20,100) | FLAT | $95,532 | -4.5% | -0.97 | 1259 |
+| CCI_Reversion(20,100) | FLAT | $95,532 | -4.5% | -0.96 | 1259 |
