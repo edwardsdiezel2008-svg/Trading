@@ -1,10 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-12-14T07:48:55.664090+00:00",
-      "flagged": {}
-    },
-    {
       "timestamp": "2026-12-14T11:20:15.322116+00:00",
       "flagged": {}
     },
@@ -792,6 +788,13 @@
     {
       "timestamp": "2026-12-31T16:50:51.263934+00:00",
       "flagged": {
+        "BANANAUSD": "elevated"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T18:42:48.109848+00:00",
+      "flagged": {
+        "POPCATUSD": "elevated",
         "BANANAUSD": "elevated"
       }
     }
