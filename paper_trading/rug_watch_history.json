@@ -1,13 +1,6 @@
 {
   "runs": [
     {
-      "timestamp": "2026-12-13T17:31:39.665256+00:00",
-      "flagged": {
-        "PONKEUSD": "elevated",
-        "ACTUSD": "elevated"
-      }
-    },
-    {
       "timestamp": "2026-12-13T21:19:24.167950+00:00",
       "flagged": {
         "ACTUSD": "elevated"
@@ -791,6 +784,12 @@
       "timestamp": "2026-12-31T02:39:10.691672+00:00",
       "flagged": {
         "BANANAUSD": "severe"
+      }
+    },
+    {
+      "timestamp": "2026-12-31T05:43:42.939514+00:00",
+      "flagged": {
+        "BANANAUSD": "elevated"
       }
     }
   ]
