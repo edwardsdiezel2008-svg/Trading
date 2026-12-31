@@ -1,10 +1,10 @@
-# MGC Paper Trading (1D) — updated 2026-12-31T10:42:36.271390+00:00
+# MGC Paper Trading (1D) — updated 2026-12-31T13:42:15.304294+00:00
 
 Latest bar: 2026-12-31 00:00:00 · 2,635 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $265,930 | +165.9% | — | 1 |
+| *Buy & Hold (benchmark)* | — | $265,119 | +165.1% | — | 1 |
 | VWAP_Reversion(20,2%) | FLAT | $110,674 | +10.7% | 0.45 | 119 |
 | Stochastic_Reversion(14,20/80) | FLAT | $101,348 | +1.3% | 0.07 | 96 |
 | Opening_Range_Breakout(6) | FLAT | $100,000 | +0.0% | — | 0 |
