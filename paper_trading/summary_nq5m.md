@@ -1,25 +1,25 @@
-# MNQ Paper Trading (5min) — updated 2026-12-31T08:47:40.855736+00:00
+# MNQ Paper Trading (5min) — updated 2026-12-31T10:42:07.860811+00:00
 
-Latest bar: 2026-12-31 08:00:00 · 40,532 bars of history · $100,000 starting capital per strategy
+Latest bar: 2026-12-31 10:00:00 · 40,566 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $91,088 | -8.9% | — | 1 |
-| ORB_ATR_Target(6,1.5xATR) | FLAT | $105,100 | +5.1% | 0.66 | 674 |
+| *Buy & Hold (benchmark)* | — | $91,193 | -8.8% | — | 1 |
+| ORB_ATR_Target(6,1.5xATR) | FLAT | $105,046 | +5.0% | 0.66 | 673 |
 | Keltner_Breakout(20,m=2.0) | FLAT | $101,115 | +1.1% | 0.17 | 117 |
-| VWAP_Reversion(20,2%) | FLAT | $100,857 | +0.9% | 0.69 | 2 |
+| VWAP_Reversion(20,2%) | FLAT | $100,853 | +0.9% | 0.69 | 2 |
 | MA_Crossover(10/50) | FLAT | $100,132 | +0.1% | 0.04 | 132 |
 | Engulfing_Reversal(0.3) | FLAT | $99,393 | -0.6% | -0.09 | 302 |
 | ATR_Vol_Breakout(14,k=1.5) | FLAT | $99,023 | -1.0% | -0.16 | 74 |
+| RSI_Reversion(14,30/70) | FLAT | $98,896 | -1.1% | -0.18 | 1144 |
 | Parabolic_SAR(af=0.02,max=0.2) | FLAT | $98,610 | -1.4% | -0.25 | 330 |
 | Opening_Range_Breakout(6) | FLAT | $98,606 | -1.4% | -0.20 | 59 |
 | Donchian_Breakout(20) | FLAT | $98,430 | -1.6% | -0.25 | 105 |
 | Supertrend(10,m=3.0) | FLAT | $98,334 | -1.7% | -0.20 | 222 |
-| RSI_Reversion(14,30/70) | FLAT | $98,300 | -1.7% | -0.28 | 1139 |
-| Stochastic_Reversion(14,20/80) | FLAT | $97,820 | -2.2% | -0.25 | 1218 |
+| Stochastic_Reversion(14,20/80) | FLAT | $97,733 | -2.3% | -0.26 | 1224 |
 | Inside_Bar_Breakout(0.6) | FLAT | $97,516 | -2.5% | -0.27 | 85 |
-| ZScore_Reversion(20,z=2.0) | LONG | $97,144 | -2.9% | -0.26 | 1520 |
 | MACD_Momentum(12/26/9) | FLAT | $97,036 | -3.0% | -0.55 | 301 |
+| ZScore_Reversion(20,z=2.0) | FLAT | $96,977 | -3.0% | -0.27 | 1520 |
 | TPO_Reversion(60,p=5) | FLAT | $96,659 | -3.3% | -0.46 | 1608 |
 | CCI_Reversion(20,100) | FLAT | $95,580 | -4.4% | -0.72 | 1086 |
 | Bollinger_Reversion(20,2sd) | FLAT | $95,228 | -4.8% | -1.91 | 61 |
