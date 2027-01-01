@@ -1,16 +1,16 @@
-# BTC/USDT Paper Trading (15min) — updated 2027-01-01T11:17:24.000861+00:00
+# BTC/USDT Paper Trading (15min) — updated 2027-01-01T14:17:41.203264+00:00
 
-Latest bar: 2027-01-01 11:15:00 · 14,205 bars of history · $100,000 starting capital per strategy
+Latest bar: 2027-01-01 14:15:00 · 14,217 bars of history · $100,000 starting capital per strategy
 
 | Strategy | Position | Equity | Total Return | Sharpe | Trades |
 |---|---|---|---|---|---|
-| *Buy & Hold (benchmark)* | — | $76,917 | -23.1% | — | 1 |
-| Keltner_Breakout(20,m=2.0) | FLAT | $119,197 | +19.2% | 1.25 | 14 |
+| *Buy & Hold (benchmark)* | — | $76,461 | -23.5% | — | 1 |
+| Keltner_Breakout(20,m=2.0) | FLAT | $119,197 | +19.2% | 1.24 | 14 |
 | Supertrend(10,m=3.0) | FLAT | $118,407 | +18.4% | 1.31 | 11 |
 | MA_Crossover(10/50) | FLAT | $115,725 | +15.7% | 1.26 | 14 |
 | ATR_Vol_Breakout(14,k=1.5) | FLAT | $114,127 | +14.1% | 1.03 | 12 |
 | Opening_Range_Breakout(6) | FLAT | $111,797 | +11.8% | 1.11 | 9 |
-| Parabolic_SAR(af=0.02,max=0.2) | FLAT | $105,338 | +5.3% | 0.51 | 20 |
+| Parabolic_SAR(af=0.02,max=0.2) | FLAT | $105,338 | +5.3% | 0.50 | 20 |
 | Inside_Bar_Breakout(0.6) | FLAT | $104,122 | +4.1% | 0.50 | 5 |
 | MACD_Momentum(12/26/9) | FLAT | $101,288 | +1.3% | 0.19 | 7 |
 | ORB_ATR_Target(6,1.5xATR) | FLAT | $96,219 | -3.8% | -0.80 | 11 |
@@ -21,6 +21,6 @@ Latest bar: 2027-01-01 11:15:00 · 14,205 bars of history · $100,000 starting c
 | VWAP_Reversion(20,2%) | FLAT | $94,648 | -5.4% | -0.77 | 10 |
 | RSI_Reversion(14,30/70) | FLAT | $94,532 | -5.5% | -1.04 | 5 |
 | TPO_Reversion(60,p=5) | FLAT | $94,531 | -5.5% | -1.16 | 5 |
-| VolProfile_Reversion(30) | FLAT | $94,109 | -5.9% | -1.10 | 8 |
+| VolProfile_Reversion(30) | FLAT | $94,109 | -5.9% | -1.09 | 8 |
 | CCI_Reversion(20,100) | FLAT | $94,015 | -6.0% | -1.37 | 6 |
 | Stochastic_Reversion(14,20/80) | FLAT | $93,493 | -6.5% | -1.14 | 4 |
